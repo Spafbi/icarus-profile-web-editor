@@ -1,1206 +1,1793 @@
 {
-    "General_Account_Unlocked_Flags": [ 3, 4, 95 ],
-    "Map_Display_Weights": {
-        "Olympus": 1,
-        "Styx": 2,
-        "Prometheus": 3,
-        "Elysium": 4,
-        "Great Hunts: Quarrite": 5,
-        "Great Hunts: Rimetusk": 6,
-        "Great Hunts: Garganutan": 7
-    },
     "MetaResources": {
         "Credits": {
             "name": "Ren",
             "addStep": 100,
-            "setMax": 999999
+            "setMax": 999999,
+            "Curated_Name": ""
         },
         "Exotic1": {
             "name": "Exotics",
             "addStep": 100,
-            "setMax": 999999
+            "setMax": 999999,
+            "Curated_Name": ""
+        },
+        "Refund": {
+            "name": "Respec Point",
+            "addStep": 100,
+            "setMax": 999999,
+            "Curated_Name": ""
         },
         "Exotic_Red": {
-            "name": "Stabilized Exotic",
+            "name": "Red Exotics",
             "addStep": 100,
-            "setMax": 999999
+            "setMax": 999999,
+            "Curated_Name": ""
         },
         "Biomass": {
             "name": "Legendary Biomass",
             "addStep": 100,
-            "setMax": 999999
-        },
-        "Licence": {
-            "name": "Legendary Licences",
-            "addStep": 10,
-            "setMax": 500
+            "setMax": 999999,
+            "Curated_Name": ""
         },
         "Exotic_Uranium": {
             "name": "Uranium Rod",
             "addStep": 100,
-            "setMax": 999999
+            "setMax": 999999,
+            "Curated_Name": ""
         },
-        "Refund": {
-            "name": "Respec Points",
-            "addStep": 10,
-            "setMax": 500
+        "Licence": {
+            "name": "Legendary Licence",
+            "addStep": 100,
+            "setMax": 999999,
+            "Curated_Name": ""
+        },
+        "Biomass_Converter": {
+            "name": "Flux",
+            "addStep": 100,
+            "setMax": 999999,
+            "Curated_Name": ""
         }
     },
     "Mission_Talents": {
         "Olympus": [
             {
-                "mission": "Beachhead",
-                "talent": "Prospect_OLY_Forest_Recon"
+                "mission": "BEACHHEAD",
+                "talent": "Prospect_OLY_Forest_Recon",
+                "Talents": [ "Prospect_OLY_Forest_Recon", "Prospect_OLY_Forest_Exploration" ],
+                "Curated_Name": ""
             },
             {
-                "mission": "Potshot",
-                "talent": "Prospect_OLY_Forest_Range",
-                "UnlockedFlags": [ 20 ]
+                "mission": "LIVEWIRE",
+                "talent": "Prospect_OLY_Forest_Scan",
+                "Curated_Name": ""
             },
             {
-                "mission": "Spelunking",
-                "talent": "Prospect_OLY_Forest_WS_Stockpile"
+                "mission": "STRANGE HARVEST",
+                "talent": "Prospect_OLY_Forest_Research",
+                "Curated_Name": ""
             },
             {
-                "mission": "Livewire",
-                "talent": "Prospect_OLY_Forest_Scan"
+                "mission": "KILL LIST",
+                "talent": "Prospect_OLY_Forest_Extermination",
+                "Curated_Name": ""
             },
             {
-                "mission": "Kill List",
-                "talent": "Prospect_OLY_Forest_Extermination"
+                "mission": "HEADSTONE",
+                "talent": "Prospect_OLY_Forest_Survey",
+                "Curated_Name": ""
             },
             {
-                "mission": "Forsaken",
-                "talent": "Prospect_OLY_Forest_Defence"
-            },
-            {
-                "mission": "Rustic",
-                "talent": "Prospect_OLY_Forest_Construction"
-            },
-            {
-                "mission": "Accumulation",
-                "talent": "Prospect_OLY_Forest_Stockpile"
-            },
-            {
-                "mission": "Headstone",
-                "talent": "Prospect_OLY_Forest_Survey"
-            },
-            {
-                "mission": "Cultivation Specialist",
-                "talent": "Prospect_OLY_SQ_Farm"
-            },
-            {
-                "mission": "Strange Harvest",
-                "talent": "Prospect_OLY_Forest_Research"
-            },
-            {
-                "mission": "Potshot",
-                "talent": "Prospect_OLY_Forest_Range"
-            },
-            {
-                "mission": "Spelunking",
-                "talent": "Prospect_OLY_Forest_WS_Stockpile"
-            },
-            {
-                "mission": "Livewire",
-                "talent": "Prospect_OLY_Forest_Scan"
-            },
-            {
-                "mission": "Kill List",
-                "talent": "Prospect_OLY_Forest_Extermination"
-            },
-            {
-                "mission": "Rustic",
-                "talent": "Prospect_OLY_Forest_Construction"
-            },
-            {
-                "mission": "Accumulation",
-                "talent": "Prospect_OLY_Forest_Stockpile"
-            },
-            {
-                "mission": "Headstone",
-                "talent": "Prospect_OLY_Forest_Survey"
-            },
-            {
-                "mission": "Cultivation Specialist",
-                "talent": "Prospect_OLY_SQ_Farm"
-            },
-            {
-                "mission": "Strange Harvest",
-                "talent": "Prospect_OLY_Forest_Research"
-            },
-            {
-                "mission": "Dry Run",
+                "mission": "DRY RUN",
                 "talent": "Prospect_OLY_Canyon_Expedition",
+                "Talents": [ "Prospect_OLY_Canyon_Expedition", "Prospect_Canyon_Exploration" ],
+                "Curated_Name": "",
                 "UnlockedFlags": [ 80 ]
             },
             {
-                "mission": "Solid Metal",
-                "talent": "Prospect_OLY_Canyons_Stockpile"
+                "mission": "DEATH RAY",
+                "talent": "Prospect_OLY_Canyon_Scan",
+                "Curated_Name": ""
             },
             {
-                "mission": "Preservation",
-                "talent": "Prospect_OLY_Canyon_Stockpile_2"
-            },
-            {
-                "mission": "Death Ray",
-                "talent": "Prospect_OLY_Canyon_Scan"
-            },
-            {
-                "mission": "Pyramid",
-                "talent": "Prospect_OLY_Canyon_Construction",
-                "UnlockedFlags": [ 81 ]
-            },
-            {
-                "mission": "Spirit Level",
-                "talent": "Prospect_OLY_Canyon_Survey",
-                "UnlockedFlags": [ 82 ]
-            },
-            {
-                "mission": "Sandy Bridges",
-                "talent": "Prospect_OLY_Canyon_LongSurvey"
-            },
-            {
-                "mission": "Field Test",
-                "talent": "Prospect_OLY_Canyon_Recovery"
-            },
-            {
-                "mission": "Fisheries Officer",
-                "talent": "Prospect_OLY_SQ_Fisher"
-            },
-            {
-                "mission": "Icestorm",
+                "mission": "ICESTORM",
                 "talent": "Prospect_OLY_Glacier_Expedition",
+                "Talents": [ "Prospect_OLY_Glacier_Expedition", "Prospect_OLY_Glacier_Exploration" ],
+                "Curated_Name": "",
                 "UnlockedFlags": [ 79 ]
             },
             {
-                "mission": "Deep Vein",
-                "talent": "Prospect_OLY_Glacier_Extraction"
+                "mission": "SEARCHLIGHT",
+                "talent": "Prospect_OLY_Glacier_Scan",
+                "Curated_Name": ""
             },
             {
-                "mission": "Influx",
-                "talent": "Prospect_OLY_Glacier_Construction"
+                "mission": "INFLUX",
+                "talent": "Prospect_OLY_Glacier_Construction",
+                "Curated_Name": ""
             },
             {
-                "mission": "Resurgence",
-                "talent": "Prospect_OLY_Glacier_Research"
+                "mission": "BROKEN ARROW",
+                "talent": "Prospect_OLY_Glacier_Recovery",
+                "Curated_Name": ""
             },
             {
-                "mission": "Searchlight",
-                "talent": "Prospect_OLY_Glacier_Scan"
+                "mission": "RESURGENCE",
+                "talent": "Prospect_OLY_Glacier_Research",
+                "Curated_Name": ""
             },
             {
-                "mission": "Broken Arrow",
-                "talent": "Prospect_OLY_Glacier_Recovery"
+                "mission": "FIELD TEST",
+                "talent": "Prospect_OLY_Canyon_Recovery",
+                "Curated_Name": ""
             },
             {
-                "mission": "Predator Specialist",
-                "talent": "Prospect_OLY_SQ_Hunter"
+                "mission": "PYRAMID",
+                "talent": "Prospect_OLY_Canyon_Construction",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 81 ]
             },
             {
-                "mission": "Waterfall",
+                "mission": "SPIRIT LEVEL",
+                "talent": "Prospect_OLY_Canyon_Survey",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 82 ]
+            },
+            {
+                "mission": "WATERFALL",
                 "talent": "Prospect_OLY_Riverlands_Expedition",
+                "Talents": [ "Prospect_OLY_Riverlands_Expedition", "Prospect_OLY_Riverlands_Exploration" ],
+                "Curated_Name": "",
                 "UnlockedFlags": [ 77 ]
             },
             {
-                "mission": "Meridian",
-                "talent": "Prospect_OLY_Riverlands_Extraction"
+                "mission": "INCURSION",
+                "talent": "Prospect_OLY_Riverlands_Scan",
+                "Curated_Name": ""
             },
             {
-                "mission": "Payday",
-                "talent": "Prospect_OLY_Arctic_Extraction"
-            },
-            {
-                "mission": "Life Line",
-                "talent": "Prospect_OLY_Riverlands_Construction"
-            },
-            {
-                "mission": "Agriculture",
-                "talent": "Prospect_OLY_Farming"
-            },
-            {
-                "mission": "Clustered",
-                "talent": "Prospect_OLY_Riverlands_Survey"
-            },
-            {
-                "mission": "Ramp Up",
-                "talent": "Prospect_OLY_Riverlands_Stockpile"
-            },
-            {
-                "mission": "Wet Work",
+                "mission": "WET WORK",
                 "talent": "Prospect_OLY_Riverlands_Extermination",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 10 ]
             },
             {
-                "mission": "Big Shot",
-                "talent": "Prospect_OLY_Riverlands_Stockpile_2",
-                "UnlockedFlags": [ 76 ]
+                "mission": "UPLIFT",
+                "talent": "Prospect_OLY_Riverlands_Research",
+                "Curated_Name": ""
             },
             {
-                "mission": "Incursion",
-                "talent": "Prospect_OLY_Riverlands_Scan"
+                "mission": "CLUSTERED",
+                "talent": "Prospect_OLY_Riverlands_Survey",
+                "Curated_Name": ""
             },
             {
-                "mission": "Fire Walk",
-                "talent": "Prospect_OLY_Riverlands_Delivery"
+                "mission": "RAMP UP",
+                "talent": "Prospect_OLY_Riverlands_Stockpile",
+                "Curated_Name": ""
             },
             {
-                "mission": "Uplift",
-                "talent": "Prospect_OLY_Riverlands_Research"
-            },
-            {
-                "mission": "Concealment",
-                "talent": "Prospect_OLY_Desert_Recovery"
-            },
-            {
-                "mission": "Black Market",
-                "talent": "Prospect_OLY_SQ_Norex"
-            },
-            {
-                "mission": "Avalance",
-                "talent": "Prospect_OLY_Arctic_Expedition",
-                "UnlockedFlags": [ 78 ]
-            },
-            {
-                "mission": "Clean Up",
-                "talent": "Prospect_OLY_Arctic_Extermination"
-            },
-            {
-                "mission": "Snowcrash",
-                "talent": "Prospect_OLY_Arctic_Recovery"
-            },
-            {
-                "mission": "Snowblind",
-                "talent": "Prospect_OLY_Arctic_Scan"
-            },
-            {
-                "mission": "Advanced Order",
-                "talent": "Prospect_OLY_Arctic_Stockpile"
-            },
-            {
-                "mission": "Station to Station",
-                "talent": "Prospect_OLY_Arctic_Survey"
-            },
-            {
-                "mission": "El Camino",
+                "mission": "EL CAMINO",
                 "talent": "Prospect_OLY_Desert_Expedition",
+                "Talents": [ "Prospect_OLY_Desert_Expedition", "Prospect_OLY_Desert_Exploration" ],
+                "Curated_Name": "",
                 "UnlockedFlags": [ 83 ]
             },
             {
-                "mission": "Relocated",
-                "talent": "Prospect_OLY_Desert_Recovery_2"
+                "mission": "AVALANCHE",
+                "talent": "Prospect_OLY_Arctic_Expedition",
+                "Talents": [ "Prospect_OLY_Arctic_Expedition", "Prospect_OLY_Arctic_Exploration" ],
+                "Curated_Name": "",
+                "UnlockedFlags": [ 78 ]
             },
             {
-                "mission": "Loose Ends",
-                "talent": "Prospect_OLY_Desert_Extermination_2"
+                "mission": "SNOWBLIND",
+                "talent": "Prospect_OLY_Arctic_Scan",
+                "Curated_Name": ""
             },
             {
-                "mission": "Carapace",
-                "talent": "Prospect_OLY_Desert_Research_2",
-                "UnlockedFlags": [ 13 ]
+                "mission": "SEVEN PILLARS",
+                "talent": "Prospect_OLY_Desert_Scan",
+                "Curated_Name": ""
             },
             {
-                "mission": "Nightwatch",
-                "talent": "Prospect_OLY_Desert_Research"
+                "mission": "NIGHTWATCH",
+                "talent": "Prospect_OLY_Desert_Research",
+                "Curated_Name": ""
             },
             {
-                "mission": "Migrating Sands",
-                "talent": "Prospect_OLY_Desert_Survey",
-                "UnlockedFlags": [ 16 ]
+                "mission": "SANDBOX",
+                "talent": "Prospect_OLY_Desert_Construction",
+                "Curated_Name": ""
             },
             {
-                "mission": "Sandbox",
-                "talent": "Prospect_OLY_Desert_Construction"
-            },
-            {
-                "mission": "Seven Pillars",
-                "talent": "Prospect_OLY_Desert_Scan"
-            },
-            {
-                "mission": "Dust Up",
+                "mission": "DUST UP",
                 "talent": "Prospect_OLY_Desert_Extermination",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 15 ]
             },
             {
-                "mission": "Nightfall",
-                "talent": "Prospect_OLY_Omni_",
-                "UnlockedFlags": [ 8, 84 ]
+                "mission": "CLEAN UP",
+                "talent": "Prospect_OLY_Arctic_Extermination",
+                "Curated_Name": ""
             },
             {
-                "mission": "Spirit Walk",
-                "talent": "Prospect_OLY_Omni_Exploration"
+                "mission": "PAYDAY",
+                "talent": "Prospect_OLY_Arctic_Extraction",
+                "Curated_Name": ""
             },
             {
-                "mission": "Voyager",
-                "talent": "Prospect_OLY_Omni_Recovery"
+                "mission": "SNOWCRASH",
+                "talent": "Prospect_OLY_Arctic_Recovery",
+                "Curated_Name": ""
             },
             {
-                "mission": "Unearthed",
+                "mission": "SPIRIT WALK",
+                "talent": "Prospect_OLY_Omni_Exploration",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "DEEP VEIN",
+                "talent": "Prospect_OLY_Glacier_Extraction",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "LIFE LINE",
+                "talent": "Prospect_OLY_Riverlands_Construction",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "SOLID METAL",
+                "talent": "Prospect_OLY_Canyons_Stockpile",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "FIRE WALK",
+                "talent": "Prospect_OLY_Riverlands_Delivery",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "ACCUMULATION",
+                "talent": "Prospect_OLY_Forest_Stockpile",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "ADVANCED ORDER",
+                "talent": "Prospect_OLY_Arctic_Stockpile",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "VOYAGER",
+                "talent": "Prospect_OLY_Omni_Recovery",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "SANDY BRIDGES",
+                "talent": "Prospect_OLY_Canyon_LongSurvey",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "BIG SHOT",
+                "talent": "Prospect_OLY_Riverlands_Stockpile_2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 76 ]
+            },
+            {
+                "mission": "AGRICULTURE",
+                "talent": "Prospect_OLY_Farming",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "CRYOGENIC",
+                "talent": "Prospect_Omni_Research_2",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "UNEARTHED",
                 "talent": "Prospect_Omni_Research",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 11 ]
             },
             {
-                "mission": "Cryogenic",
-                "talent": "Prospect_Omni_Research_2"
+                "mission": "CONCEALMENT",
+                "talent": "Prospect_OLY_Desert_Recovery",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "PRESERVATION",
+                "talent": "Prospect_OLY_Canyon_Stockpile_2",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "MERIDIAN",
+                "talent": "Prospect_OLY_Riverlands_Extraction",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "LOOSE ENDS",
+                "talent": "Prospect_OLY_Desert_Extermination_2",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "CARAPACE",
+                "talent": "Prospect_OLY_Desert_Research_2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 13 ]
+            },
+            {
+                "mission": "FORSAKEN",
+                "talent": "Prospect_OLY_Forest_Defence",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "RUSTIC",
+                "talent": "Prospect_OLY_Forest_Construction",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "MIGRATING SANDS",
+                "talent": "Prospect_OLY_Desert_Survey",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 16 ]
+            },
+            {
+                "mission": "NIGHTFALL",
+                "talent": "Prospect_OLY_Omni_",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 8, 84 ]
+            },
+            {
+                "mission": "POTSHOT",
+                "talent": "Prospect_OLY_Forest_Range",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 20 ]
+            },
+            {
+                "mission": "SPELUNKING",
+                "talent": "Prospect_OLY_Forest_WS_Stockpile",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "STATION TO STATION",
+                "talent": "Prospect_OLY_Arctic_Survey",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "RELOCATED",
+                "talent": "Prospect_OLY_Desert_Recovery_2",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "CULTIVATION SPECIALIST",
+                "talent": "Prospect_OLY_SQ_Farm",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "BLACK MARKET",
+                "talent": "Prospect_OLY_SQ_Norex",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "PREDATOR SPECIALIST",
+                "talent": "Prospect_OLY_SQ_Hunter",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "FISHERIES OFFICER",
+                "talent": "Prospect_OLY_SQ_Fisher",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "WILDLIFE SPECIALIST",
+                "talent": "Prospect_OLY_SQ_Wildlife",
+                "Curated_Name": ""
             }
         ],
         "Styx": [
             {
-                "mission": "Omphalos",
-                "talent": "Prospect_STYX_A_Expedition"
+                "mission": "OMPHALOS",
+                "talent": "Prospect_Styx_A_Expedition",
+                "Talents": [ "Prospect_Styx_A_Expedition", "Prospect_Styx_A_Exploration" ],
+                "Curated_Name": ""
             },
             {
-                "mission": "Repopulation",
-                "talent": "Prospect_STYX_A_Research"
+                "mission": "MAELSTROM",
+                "talent": "Prospect_Styx_B_Expedition",
+                "Talents": [ "Prospect_Styx_B_Expedition", "Prospect_Styx_B_Exploration" ],
+                "Curated_Name": ""
             },
             {
-                "mission": "Encroachment",
-                "talent": "Prospect_STYX_A_Extermination2",
-                "UnlockedFlags": [ 74 ]
+                "mission": "VERTIGO",
+                "talent": "Prospect_Styx_E_Expedition",
+                "Talents": [ "Prospect_Styx_E_Expedition", "Prospect_Styx_E_Exploration" ],
+                "Curated_Name": ""
             },
             {
-                "mission": "Highrise",
-                "talent": "Prospect_STYX_A_Construction",
-                "UnlockedFlags": [ 75 ]
+                "mission": "RICOCHET",
+                "talent": "Prospect_Styx_C_Expedition",
+                "Talents": [ "Prospect_Styx_C_Expedition", "Prospect_Styx_C_Exploration" ],
+                "Curated_Name": ""
             },
             {
-                "mission": "Maelstrom",
-                "talent": "Prospect_STYX_B_Expedition"
+                "mission": "ZEPHYR",
+                "talent": "Prospect_Styx_D_Expedition",
+                "Talents": [ "Prospect_Styx_D_Expedition", "Prospect_Styx_D_Exploration" ],
+                "Curated_Name": ""
             },
             {
-                "mission": "Cultivation Specialist",
-                "talent": "Prospect_STYX_SQ_Farm"
+                "mission": "GOSSAMER",
+                "talent": "Prospect_Styx_D_Research",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 72 ]
             },
             {
-                "mission": "Husk",
-                "talent": "Prospect_STYX_A_Extermination",
-                "UnlockedFlags": [ 17 ]
-            },
-            {
-                "mission": "Ironclad",
-                "talent": "Prospect_STYX_B_Research",
-                "UnlockedFlags": [ 9 ]
-            },
-            {
-                "mission": "Opulence",
-                "talent": "Prospect_STYX_B_Stockpile"
-            },
-            {
-                "mission": "Halcyon",
-                "talent": "Prospect_STYX_B_Extermination"
-            },
-            {
-                "mission": "Ricochet",
-                "talent": "Prospect_STYX_C_Expedition"
-            },
-            {
-                "mission": "Predator Specialist",
-                "talent": "Prospect_STYX_SQ_Hunter"
-            },
-            {
-                "mission": "Alcazar",
-                "talent": "Prospect_STYX_C_Construction",
+                "mission": "ALCAZAR",
+                "talent": "Prospect_Styx_C_Construction",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 73 ]
             },
             {
-                "mission": "Oasis",
-                "talent": "Prospect_STYX_C_Fishing"
+                "mission": "RENDEZVOUS",
+                "talent": "Prospect_Styx_D_Delivery",
+                "Curated_Name": ""
             },
             {
-                "mission": "Augmentation",
-                "talent": "Prospect_STYX_C_Extermination2",
-                "UnlockedFlags": [ 12 ]
+                "mission": "BALLISTIC",
+                "talent": "Prospect_Styx_C_Extermination",
+                "Curated_Name": ""
             },
             {
-                "mission": "Ballistic",
-                "talent": "Prospect_STYX_C_Extermination"
+                "mission": "HALCYON",
+                "talent": "Prospect_Styx_B_Extermination",
+                "Curated_Name": ""
             },
             {
-                "mission": "Vertigo",
-                "talent": "Prospect_STYX_E_Expedition"
-            },
-            {
-                "mission": "Fisheries Officer",
-                "talent": "Prospect_STYX_SQ_Fisher"
-            },
-            {
-                "mission": "Crescendo",
-                "talent": "Prospect_STYX_E_Survey",
+                "mission": "CRESCENDO",
+                "talent": "Prospect_Styx_E_Survey",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 14 ]
             },
             {
-                "mission": "Remnant",
-                "talent": "Prospect_STYX_E_Extraction"
+                "mission": "HUSK",
+                "talent": "Prospect_Styx_A_Extermination",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 17 ]
             },
             {
-                "mission": "Flatline",
-                "talent": "Prospect_STYX_E_Research",
+                "mission": "FLATLINE",
+                "talent": "Prospect_Styx_E_Research",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 70 ]
             },
             {
-                "mission": "Lupine",
-                "talent": "Prospect_STYX_D_Extermination",
+                "mission": "ABYSS",
+                "talent": "Prospect_Styx_D_Research_2",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "LUPINE",
+                "talent": "Prospect_Styx_D_Extermination",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 18 ]
             },
             {
-                "mission": "Zephyr",
-                "talent": "Prospect_STYX_D_Expedition"
+                "mission": "HIGHRISE",
+                "talent": "Prospect_Styx_A_Construction",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 75 ]
             },
             {
-                "mission": "Genesis",
-                "talent": "Prospect_STYX_D_Recovery",
+                "mission": "OPULENCE",
+                "talent": "Prospect_Styx_B_Stockpile",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "AUGMENTATION",
+                "talent": "Prospect_Styx_C_Extermination2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 12 ]
+            },
+            {
+                "mission": "REMNANT",
+                "talent": "Prospect_Styx_E_Extraction",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "IRONCLAD",
+                "talent": "Prospect_Styx_B_Research",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 9 ]
+            },
+            {
+                "mission": "ENCROACHMENT",
+                "talent": "Prospect_Styx_A_Extermination2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 74 ]
+            },
+            {
+                "mission": "OASIS",
+                "talent": "Prospect_Styx_C_Fishing",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 71 ]
+            },
+            {
+                "mission": "GENESIS",
+                "talent": "Prospect_Styx_D_Recovery",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 69 ]
             },
             {
-                "mission": "Rendezvous",
-                "talent": "Prospect_STYX_D_Delivery"
+                "mission": "REPOPULATION",
+                "talent": "Prospect_Styx_A_Research",
+                "Curated_Name": ""
             },
             {
-                "mission": "Black Market",
-                "talent": "Prospect_STYX_SQ_Norex"
+                "mission": "CULTIVATION SPECIALIST",
+                "talent": "Prospect_STYX_SQ_Farm",
+                "Curated_Name": ""
             },
             {
-                "mission": "Abyss",
-                "talent": "Prospect_STYX_D_Research_2"
+                "mission": "BLACK MARKET",
+                "talent": "Prospect_STYX_SQ_Norex",
+                "Curated_Name": ""
             },
             {
-                "mission": "Gossamer",
-                "talent": "Prospect_STYX_D_Research",
-                "UnlockedFlags": [ 72 ]
+                "mission": "PREDATOR SPECIALIST",
+                "talent": "Prospect_Styx_SQ_Hunter",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "FISHERIES OFFICER",
+                "talent": "Prospect_Styx_SQ_Fisher",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "WILDLIFE SPECIALIST",
+                "talent": "Prospect_STYX_SQ_Wildlife",
+                "Curated_Name": ""
             }
         ],
         "Prometheus": [
             {
-                "mission": "Nomad",
-                "talent": "Prospect_PRO_Story_1"
+                "mission": "NOMAD",
+                "talent": "Prospect_Pro_Story_1",
+                "Curated_Name": ""
             },
             {
-                "mission": "Cultivation Specialist",
-                "talent": "Prospect_PRO_SQ_Farm"
+                "mission": "OFFENDER",
+                "talent": "Prospect_Pro_Story_2",
+                "Talents": [ "Prospect_Pro_Story_2", "Prospect_Pro_A_Exploration" ],
+                "Curated_Name": ""
             },
             {
-                "mission": "Offender",
-                "talent": "Prospect_PRO_Story_2"
-            },
-            {
-                "mission": "Fisheries Officer",
-                "talent": "Prospect_PRO_SQ_Fisher"
-            },
-            {
-                "mission": "Crystal",
-                "talent": "Prospect_PRO_A_Extraction"
-            },
-            {
-                "mission": "Celebrity Chef",
-                "talent": "Prospect_PRO_A_Stockpile",
-                "UnlockedFlags": [ 68 ]
-            },
-            {
-                "mission": "Shadowed",
-                "talent": "Prospect_PRO_Story_3",
-                "UnlockedFlags": [ 63 ]
-            },
-            {
-                "mission": "Treehut",
-                "talent": "Prospect_PRO_C_Construction",
-                "UnlockedFlags": [ 66 ]
-            },
-            {
-                "mission": "Predator Specialist",
-                "talent": "Prospect_PRO_SQ_Hunter"
-            },
-            {
-                "mission": "Miasmic",
-                "talent": "Prospect_PRO_C_Research",
-                "UnlockedFlags": [ 65 ]
-            },
-            {
-                "mission": "Tempest",
-                "talent": "Prospect_PRO_Story_4",
+                "mission": "TEMPEST",
+                "talent": "Prospect_Pro_B_Exploration",
+                "Talents": [ "Prospect_Pro_B_Exploration", "Prospect_Pro_Story_4" ],
+                "Curated_Name": "",
                 "UnlockedFlags": [ 60 ]
             },
             {
-                "mission": "Magmatic",
-                "talent": "Prospect_PRO_B_Extermination",
-                "UnlockedFlags": [ 67 ]
+                "mission": "SHADOWED",
+                "talent": "Prospect_Pro_C_Exploration",
+                "Talents": [ "Prospect_Pro_C_Exploration", "Prospect_Pro_Story_3" ],
+                "Curated_Name": "",
+                "UnlockedFlags": [ 63 ]
             },
             {
-                "mission": "Dispatch",
-                "talent": "Prospect_PRO_Story_5"
-            },
-            {
-                "mission": "Black Market",
-                "talent": "Prospect_PRO_SQ_Norex"
-            },
-            {
-                "mission": "Fracture",
-                "talent": "Prospect_PRO_Story_6",
+                "mission": "FRACTURE",
+                "talent": "Prospect_Pro_Story_6",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 19 ]
             },
             {
-                "mission": "Ashlands",
-                "talent": "Prospect_PRO_Ashlands_Story",
+                "mission": "DISPATCH",
+                "talent": "Prospect_Pro_Story_5",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "TREEHUT",
+                "talent": "Prospect_Pro_C_Construction",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 66 ]
+            },
+            {
+                "mission": "MAGMATIC",
+                "talent": "Prospect_Pro_B_Extermination",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 67 ]
+            },
+            {
+                "mission": "CRYSTAL",
+                "talent": "Prospect_Pro_A_Extraction",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "CELEBRITY CHEF",
+                "talent": "Prospect_Pro_A_Stockpile",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 68 ]
+            },
+            {
+                "mission": "MIASMIC",
+                "talent": "Prospect_Pro_C_Research",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 65 ]
+            },
+            {
+                "mission": "ASHLANDS",
+                "talent": "Prospect_Pro_Ashlands_Story",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 57 ]
             },
             {
-                "mission": "Crisis",
-                "talent": "Prospect_PRO_D_Recovery",
-                "UnlockedFlags": [ 7 ]
-            },
-            {
-                "mission": "Stranded",
-                "talent": "Prospect_PRO_D_Resupply",
-                "UnlockedFlags": [ 62 ]
-            },
-            {
-                "mission": "Rescue",
-                "talent": "Prospect_PRO_D_Rescue",
-                "UnlockedFlags": [ 59 ]
-            },
-            {
-                "mission": "Composition",
-                "talent": "Prospect_PRO_D_Research",
-                "UnlockedFlags": [ 61 ]
-            },
-            {
-                "mission": "Ice Sheet",
-                "talent": "Prospect_PRO_Icesheet_Story",
+                "mission": "ICE SHEET",
+                "talent": "Prospect_Pro_Icesheet_Story",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 58 ]
             },
             {
-                "mission": "Drover",
-                "talent": "Prospect_PRO_E_Research",
+                "mission": "COMPOSITION",
+                "talent": "Prospect_Pro_D_Research",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 61 ]
+            },
+            {
+                "mission": "DROVER",
+                "talent": "Prospect_Pro_E_Research",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 64 ]
             },
             {
-                "mission": "Null Sector",
-                "talent": "Prospect_PRO_Nullsector_Story",
+                "mission": "CRISIS",
+                "talent": "Prospect_Pro_D_Recovery",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 7 ]
+            },
+            {
+                "mission": "RESCUE",
+                "talent": "Prospect_Pro_D_Rescue",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 59 ]
+            },
+            {
+                "mission": "STRANDED",
+                "talent": "Prospect_Pro_D_Resupply",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 62 ]
+            },
+            {
+                "mission": "NULL SECTOR",
+                "talent": "Prospect_Pro_Nullsector_Story",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 6 ]
+            },
+            {
+                "mission": "CULTIVATION SPECIALIST",
+                "talent": "Prospect_PRO_SQ_Farm",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "BLACK MARKET",
+                "talent": "Prospect_PRO_SQ_Norex",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "PREDATOR SPECIALIST",
+                "talent": "Prospect_PRO_SQ_Hunter",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "FISHERIES OFFICER",
+                "talent": "Prospect_PRO_SQ_Fisher",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "WILDLIFE SPECIALIST",
+                "talent": "Prospect_PRO_SQ_Wildlife",
+                "Curated_Name": ""
             }
         ],
         "Elysium": [
             {
-                "mission": "Lost",
+                "mission": "LOST",
                 "talent": "Prospect_ELY_Story_1",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 93 ]
             },
             {
-                "mission": "Igloo",
-                "talent": "Prospect_ELY_SQ_Igloo"
+                "mission": "RELICS",
+                "talent": "Prospect_ELY_Story_2",
+                "Curated_Name": ""
             },
             {
-                "mission": "Evolution",
-                "talent": "Prospect_ELY_SQ_Yeti",
-                "UnlockedFlags": [ 87 ]
-            },
-            {
-                "mission": "Fisheries Officer",
-                "talent": "Prospect_ELY_SQ_Fisher"
-            },
-            {
-                "mission": "Relics",
-                "talent": "Prospect_ELY_Story_2"
-            },
-            {
-                "mission": "Cultivation Specialist",
-                "talent": "Prospect_ELY_SQ_Farm"
-            },
-            {
-                "mission": "Nexus",
+                "mission": "NEXUS",
                 "talent": "Prospect_ELY_Story_3",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 90 ]
             },
             {
-                "mission": "Predator Specialist",
-                "talent": "Prospect_ELY_SQ_Hunter"
-            },
-            {
-                "mission": "Angler",
-                "talent": "Prospect_ELY_SQ_Fish"
-            },
-            {
-                "mission": "Fallout",
+                "mission": "FALLOUT",
                 "talent": "Prospect_ELY_Story_4",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 99 ]
             },
             {
-                "mission": "Black Market",
-                "talent": "Prospect_ELY_SQ_Norex"
-            },
-            {
-                "mission": "Rift",
+                "mission": "RIFT",
                 "talent": "Prospect_ELY_Story_5",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 91 ]
             },
             {
-                "mission": "Reconing",
+                "mission": "RECKONING",
                 "talent": "Prospect_ELY_Story_6",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 89 ]
             },
             {
-                "mission": "Ambush",
+                "mission": "IGLOO",
+                "talent": "Prospect_ELY_SQ_Igloo",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "EVOLUTION",
+                "talent": "Prospect_ELY_SQ_Yeti",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 87 ]
+            },
+            {
+                "mission": "ANGLER",
+                "talent": "Prospect_ELY_SQ_Fish",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "CULTIVATION SPECIALIST",
+                "talent": "Prospect_ELY_SQ_Farm",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "BLACK MARKET",
+                "talent": "Prospect_ELY_SQ_Norex",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "PREDATOR SPECIALIST",
+                "talent": "Prospect_ELY_SQ_Hunter",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "FISHERIES OFFICER",
+                "talent": "Prospect_ELY_SQ_Fisher",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "AMBUSH",
                 "talent": "Prospect_ELY_SQ_Speeder1",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 98 ]
             },
             {
-                "mission": "Lifeline",
+                "mission": "LIFELINE",
                 "talent": "Prospect_ELY_SQ_Speeder2",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 97 ]
             },
             {
-                "mission": "Courier",
+                "mission": "COURIER",
                 "talent": "Prospect_ELY_SQ_Speeder3",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 96 ]
             },
             {
-                "mission": "Trials",
+                "mission": "TRIALS",
                 "talent": "Prospect_ELY_SQ_Speeder4",
+                "Curated_Name": "",
                 "UnlockedFlags": [ 88 ]
+            },
+            {
+                "mission": "WILDLIFE SPECIALIST",
+                "talent": "Prospect_ELY_SQ_Wildlife",
+                "Curated_Name": ""
+            }
+        ],
+        "Great Hunts: Quarrite": [
+            {
+                "mission": "MISSING MINERS",
+                "talent": "GH_RG_A",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "BRILLIANCE",
+                "talent": "GH_RG_D",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 85 ]
+            },
+            {
+                "mission": "LIBERATION",
+                "talent": "GH_RG_C",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 51, 54 ]
+            },
+            {
+                "mission": "EARTHQUAKE",
+                "talent": "GH_RG_Final",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 28, 56 ]
+            },
+            {
+                "mission": "HABITAT",
+                "talent": "GH_RG_B",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 55 ]
+            },
+            {
+                "mission": "REPERCUSSION",
+                "talent": "GH_RG_D2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 35 ]
+            },
+            {
+                "mission": "ELIMINATION",
+                "talent": "GH_RG_F",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 52 ]
+            },
+            {
+                "mission": "RESEARCH",
+                "talent": "GH_RG_C2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 31 ]
+            },
+            {
+                "mission": "PROTOTYPE",
+                "talent": "GH_RG_O1",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 21 ]
+            },
+            {
+                "mission": "WEAKNESS",
+                "talent": "GH_RG_O2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 32 ]
+            },
+            {
+                "mission": "REBUILDING",
+                "talent": "GH_RG_E",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 53 ]
+            }
+        ],
+        "Great Hunts: Rimetusk": [
+            {
+                "mission": "RESEARCH",
+                "talent": "GH_IM_A",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 44 ]
+            },
+            {
+                "mission": "MUTATION",
+                "talent": "GH_IM_B",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 46 ]
+            },
+            {
+                "mission": "HYPOTHESIS",
+                "talent": "GH_IM_C",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 22 ]
+            },
+            {
+                "mission": "DESTRUCTION",
+                "talent": "GH_IM_D",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 33 ]
+            },
+            {
+                "mission": "FIELDWORK",
+                "talent": "GH_IM_C2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 49 ]
+            },
+            {
+                "mission": "GLACIATION",
+                "talent": "GH_IM_Final",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 29, 50 ]
+            },
+            {
+                "mission": "PREVENTION",
+                "talent": "GH_IM_D2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 25 ]
+            },
+            {
+                "mission": "SURVIVORS",
+                "talent": "GH_IM_O1",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 24 ]
+            },
+            {
+                "mission": "PROPAGATION",
+                "talent": "GH_IM_O3",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 48 ]
+            },
+            {
+                "mission": "SUPPLEMENTARY",
+                "talent": "GH_IM_O2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 47 ]
+            },
+            {
+                "mission": "EXPERIMENTS",
+                "talent": "GH_IM_A2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 45 ]
+            }
+        ],
+        "Great Hunts: Garganutan": [
+            {
+                "mission": "BREAKOUT",
+                "talent": "GH_Ape_A",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 23 ]
+            },
+            {
+                "mission": "OBLITERATION",
+                "talent": "GH_Ape_O1",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 42 ]
+            },
+            {
+                "mission": "COMPLIANCE",
+                "talent": "GH_Ape_C",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 38 ]
+            },
+            {
+                "mission": "EXTINCTION",
+                "talent": "GH_Ape_Final",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 30, 43 ]
+            },
+            {
+                "mission": "ENCLAVE",
+                "talent": "GH_Ape_B",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "ETHICS",
+                "talent": "GH_Ape_D2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 40 ]
+            },
+            {
+                "mission": "STRANGE TROOP",
+                "talent": "GH_Ape_F",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 37 ]
+            },
+            {
+                "mission": "EXPURGATION",
+                "talent": "GH_Ape_C2",
+                "Curated_Name": ""
+            },
+            {
+                "mission": "SELLOUT",
+                "talent": "GH_Ape_D",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 36 ]
+            },
+            {
+                "mission": "CURIOSITY",
+                "talent": "GH_Ape_E",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 39 ]
+            },
+            {
+                "mission": "APE ESCAPE",
+                "talent": "GH_Ape_G",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 27 ]
+            },
+            {
+                "mission": "BLOOD THIRST",
+                "talent": "GH_Ape_E2",
+                "Curated_Name": "",
+                "UnlockedFlags": [ 41 ]
             }
         ]
-    },    
+    },
     "Unlocked_Flags": [
         {
+            "talent": 0,
+            "rewards": "Mission Communicator T2 Upgrade",
+            "Curated_Name": ""
+        },
+        {
+            "talent": 1,
+            "rewards": "Mission Communicator T3 Upgrade",
+            "Curated_Name": ""
+        },
+        {
+            "talent": 2,
+            "rewards": "Mission Communicator T4 Upgrade",
+            "Curated_Name": ""
+        },
+        {
             "talent": 3,
-            "rewards": "Level 10 Boost Consumed (Styx) - Turn off to enable use the Level 10 Boost"
+            "rewards": "Styx Level Boost Claimed",
+            "Curated_Name": "Level 10 Boost Consumed (Styx) - Turn off to enable use the Level 10 Boost"
         },
         {
             "talent": 4,
-            "rewards": "Level 20 Boost Consumed (Promethius) - Turn off to enable use the Level 20 Boost"
+            "rewards": "Prometheus Level Boost Claimed",
+            "Curated_Name": "Level 20 Boost Consumed (Promethius) - Turn off to enable use the Level 20 Boost"
         },
         {
             "talent": 5,
-            "rewards": "Welcome to Icarus message explaining the three game modes."
+            "rewards": "Has Seen NewGame Prompt",
+            "Curated_Name": "Welcome to Icarus message explaining the three game modes."
         },
         {
             "talent": 6,
-            "rewards": "Grants 3 Extra Character Talent Points"
+            "rewards": "NullsectorStoryTalents",
+            "Curated_Name": "Grants 2 Extra Character Talent Points"
         },
         {
             "talent": 7,
-            "rewards": "HEAL Device"
+            "rewards": "HEAL Device",
+            "Curated_Name": ""
         },
         {
             "talent": 8,
-            "rewards": "Grants 2 Extra Character Talent Points"
+            "rewards": "OlympusNightfallTalents",
+            "Curated_Name": "Grants 2 Extra Character Talent Points"
         },
         {
             "talent": 9,
-            "rewards": "Grants 2 Extra Character Talent Points"
+            "rewards": "StyxIroncladTalents",
+            "Curated_Name": "Grants 2 Extra Character Talent Points"
         },
         {
             "talent": 10,
-            "rewards": "Animal Bait, Poisoned Animal Bait"
+            "rewards": "Animal Bait, Poisoned Animal Bait",
+            "Curated_Name": ""
         },
         {
             "talent": 11,
-            "rewards": "Caveworm Knife, Caveworm Spear, Caveworm Throwing Knife, Caveworm Javelin"
+            "rewards": "Caveworm Knife, Caveworm Spear, Caveworm Throwing Knife, Caveworm Javelin",
+            "Curated_Name": ""
         },
         {
             "talent": 12,
-            "rewards": "Caveworm Arrow, Caveworm Bow"
+            "rewards": "Caveworm Arrow, Caveworm Bow",
+            "Curated_Name": ""
         },
         {
             "talent": 13,
-            "rewards": "Scorpion Hedgehog, Scorpion Pincer Trap"
+            "rewards": "Scorpion Hedgehog, Scorpion Pincer Trap",
+            "Curated_Name": ""
         },
         {
             "talent": 14,
-            "rewards": "Sandworm Knife, Sandworm Spear, Sandworm Throwing Knife, Sandworm Javelin"
+            "rewards": "Sandworm Knife, Sandworm Spear, Sandworm Throwing Knife, Sandworm Javelin",
+            "Curated_Name": ""
         },
         {
             "talent": 15,
-            "rewards": "Sandworm Arrow, Sandworm Bow"
+            "rewards": "Sandworm Arrow, Sandworm Bow",
+            "Curated_Name": ""
         },
         {
             "talent": 16,
-            "rewards": "Sandworm Head Armor, Sandworm Chest Armor, Sandworm Arms Armor, Sandworm Leg Armor, Sandworm Feet Armor"
+            "rewards": "Sandworm Head Armor, Sandworm Chest Armor, Sandworm Arms Armor, Sandworm Leg Armor, Sandworm Feet Armor",
+            "Curated_Name": ""
         },
         {
             "talent": 17,
-            "rewards": "Scorpion Head Armor, Scorpion Chest Armor, Scorpion Legs Armor, Scorpion Arms Armor, Scorpion Feet Armor"
+            "rewards": "Scorpion Head Armor, Scorpion Chest Armor, Scorpion Legs Armor, Scorpion Arms Armor, Scorpion Feet Armor",
+            "Curated_Name": ""
         },
         {
             "talent": 18,
-            "rewards": "Blackwolf Knife, Blackwolf Arrow, Blackwolf Throwing Knife"
+            "rewards": "Black Wolf Knife, Black Wolf Arrow, Black Wolf Throwing Knife",
+            "Curated_Name": ""
         },
         {
             "talent": 19,
-            "rewards": "Broken Pottery, Decorative Shell"
+            "rewards": "Broken Pottery, Decorative shell",
+            "Curated_Name": ""
         },
         {
             "talent": 20,
-            "rewards": "Target Dummy, Bullseye Target"
+            "rewards": "Target Dummy, Bullseye Target",
+            "Curated_Name": ""
         },
         {
             "talent": 21,
-            "rewards": "Prototype Drill Arrow"
+            "rewards": "Prototype Drill Arrow",
+            "Curated_Name": ""
         },
         {
             "talent": 22,
-            "rewards": "Enzymatic Mutation Ammo"
+            "rewards": "Enzymatic Mutation Ammo",
+            "Curated_Name": ""
         },
         {
             "talent": 23,
-            "rewards": "Battered Centrifuge, Battered Shaker, Battered Microscope, Battered Test Tubes, Battlered Lab Desk"
+            "rewards": "Battered Centrifuge, Battered Shaker, Battered Microscope, Battered Test Tubes, Battered Lab Desk",
+            "Curated_Name": ""
         },
         {
             "talent": 24,
-            "rewards": "Echo Device"
+            "rewards": "ECHO Device",
+            "Curated_Name": ""
         },
         {
             "talent": 25,
-            "rewards": "Luriform Serum"
+            "rewards": "Luriform Serum",
+            "Curated_Name": ""
         },
         {
             "talent": 26,
-            "rewards": "Bio Workshop message"
+            "rewards": "Has Seen GreatHunts Prompt",
+            "Curated_Name": "Great Hunts Bio Workshop message"
         },
         {
             "talent": 27,
-            "rewards": "Banana Farming Packet"
+            "rewards": "Banana Farming Packet",
+            "Curated_Name": ""
         },
         {
             "talent": 28,
-            "rewards": "Mining Armature, Grants 2 Extra Character Talent Points"
+            "rewards": "GH RG FINAL, Rock Golem",
+            "Curated_Name": "Mining Armature, Grants 2 Extra Character Talent Points"
         },
         {
             "talent": 29,
-            "rewards": "Tactical Bow, Grants 2 Extra Character Talent Points"
+            "rewards": "GH IM FINAL, Legendary Bow",
+            "Curated_Name": "Tactical Bow, Grants 2 Extra Character Talent Points"
         },
         {
             "talent": 30,
-            "rewards": "Anti-Materiel Rifle, Grants 2 Extra Character Talent Points"
+            "rewards": "GH APE FINAL, Legendary Sniper",
+            "Curated_Name": "Anti-Materiel Rifle, Grants 2 Extra Character Talent Points"
         },
         {
             "talent": 31,
-            "rewards": "Carbonweave Head Armor, Carbonweave Chest Armor, Carbonweave Arms Armor, Carbonweave Legs Armor, Carbonweave Feet Armor"
+            "rewards": "Carbonweave Head Armor, Carbonweave Chest Armor, Carbonweave Arms Armor, Carbonweave Legs Armor, Carbonweave Feet Armor",
+            "Curated_Name": ""
         },
         {
             "talent": 32,
-            "rewards": "Carbonweave Backpack"
+            "rewards": "Carbonweave Backpack",
+            "Curated_Name": ""
         },
         {
             "talent": 33,
-            "rewards": "Arctic Head Armor, Arctic Chest Armor, Arctic Arms Armor, Arctic Legs Armor, Arctic Feet Armor"
+            "rewards": "Arctic Survival Head Armor, Arctic Survival Chest Armor, Arctic Survival Arms Armor, Arctic Survival Legs Armor, Arctic Survival Feet Armor",
+            "Curated_Name": ""
+        },
+        {
+            "talent": 34,
+            "rewards": "GrantedBlueprint MinerArmor",
+            "Curated_Name": ""
         },
         {
             "talent": 35,
-            "rewards": "Prototype Mini Thumper"
+            "rewards": "Prototype Mini Thumper",
+            "Curated_Name": ""
         },
         {
             "talent": 36,
-            "rewards": "Garganutan Fishing Trap"
+            "rewards": "Garganutan Fishing Trap",
+            "Curated_Name": ""
         },
         {
             "talent": 37,
-            "rewards": "Garganutan Grenade"
+            "rewards": "Garganutan Grenade",
+            "Curated_Name": ""
         },
         {
             "talent": 38,
-            "rewards": "Garganutan Frenzy Tonic"
+            "rewards": "Garganutan Frenzy Tonic",
+            "Curated_Name": ""
         },
         {
             "talent": 39,
-            "rewards": "Garganutan Sonic Attractor"
+            "rewards": "Garganutan Sonic Attractor",
+            "Curated_Name": ""
         },
         {
             "talent": 40,
-            "rewards": "Garganutan Damage Module"
+            "rewards": "Garganutan Damage Module",
+            "Curated_Name": ""
         },
         {
             "talent": 41,
-            "rewards": "Garganutan Force Attachment"
+            "rewards": "Garganutan Force Attachment",
+            "Curated_Name": ""
         },
         {
             "talent": 42,
-            "rewards": "Garganutan Head Armor, Garganutan Chest Armor, Garganutan Arms Armor, Garganutan Legs Armor, Garganutan Feet Armor"
+            "rewards": "Garganutan Head Armor, Garganutan Chest Armor, Garganutan Arms Armor, Garganutan Legs Armor, Garganutan Feet Armor",
+            "Curated_Name": ""
         },
         {
             "talent": 43,
-            "rewards": "Garganutan Prime Trophy, Garganutan Rug"
+            "rewards": "Garganutan Prime Trophy, Garganutan Rug",
+            "Curated_Name": ""
         },
         {
             "talent": 44,
-            "rewards": "Rimetusk Arctic Module"
+            "rewards": "Rimetusk Arctic Module",
+            "Curated_Name": ""
         },
         {
             "talent": 45,
-            "rewards": "Rimetusk Frost Attachement"
+            "rewards": "Rimetusk Frost Attachment",
+            "Curated_Name": ""
         },
         {
             "talent": 46,
-            "rewards": "Rimetusk Snap Trap"
+            "rewards": "Rimetusk Snap Trap",
+            "Curated_Name": ""
         },
         {
             "talent": 47,
-            "rewards": "Rimetusk Spear, Rimetusk Javelin"
+            "rewards": "Rimetusk Spear, Rimetusk Javelin",
+            "Curated_Name": ""
         },
         {
             "talent": 48,
-            "rewards": "Rimetusk Shield"
+            "rewards": "Rimetusk Shield",
+            "Curated_Name": ""
         },
         {
             "talent": 49,
-            "rewards": "Rimetusk Head Armor, Rimetusk Chest Armor, Rimetusk Arms Armor, Rimetusk Legs Armor, Rimetusk Feet Armor"
+            "rewards": "Rimetusk Head Armor, Rimetusk Chest Armor, Rimetusk Arms Armor, Rimetusk Legs Armor, Rimetusk Feet Armor",
+            "Curated_Name": ""
         },
         {
             "talent": 50,
-            "rewards": "Rimetusk Head Trophy, Rimetusk Display Trophy, Rimetusk Chandelier"
+            "rewards": "Rimetusk Head Trophy, Rimetusk Display Trophy, Rimetusk Chandelier",
+            "Curated_Name": ""
         },
         {
             "talent": 51,
-            "rewards": "Quarrite Grenade"
+            "rewards": "Quarrite Grenade",
+            "Curated_Name": ""
         },
         {
             "talent": 52,
-            "rewards": "Quarrite Armor Attachment"
+            "rewards": "Quarrite Armor Attachment",
+            "Curated_Name": ""
         },
         {
             "talent": 53,
-            "rewards": "Quarrite Mining Module"
+            "rewards": "Quarrite Mining Module",
+            "Curated_Name": ""
         },
         {
             "talent": 54,
-            "rewards": "Quarrite Gun"
+            "rewards": "Quarrite Gun",
+            "Curated_Name": ""
         },
         {
             "talent": 55,
-            "rewards": "Quarrite Sledgehammer"
+            "rewards": "Quarrite Sledgehammer",
+            "Curated_Name": ""
         },
         {
             "talent": 56,
-            "rewards": "Quarrite Throne Trophy, Quarrite Lamp, Quarrite Throne"
+            "rewards": "Quarrite Throne Trophy, Quarrite Lamp, Quarrite Throne",
+            "Curated_Name": ""
         },
         {
             "talent": 57,
-            "rewards": "Lava Hunter Throne, Lava Hunter Display, Lava Hunter Trophy"
+            "rewards": "Lava Hunter Throne, Lava Hunter Display, Lava Hunter Trophy",
+            "Curated_Name": ""
         },
         {
             "talent": 58,
-            "rewards": "Lava Hunter Bomber Mine"
+            "rewards": "Lava Hunter Bomber Mine",
+            "Curated_Name": ""
         },
         {
             "talent": 59,
-            "rewards": "Lava Hunter Heated Backpack"
+            "rewards": "Lava Hunter Heated Backpack",
+            "Curated_Name": ""
         },
         {
             "talent": 60,
-            "rewards": "Lava Hunter Sickle"
+            "rewards": "Lava Hunter Sickle",
+            "Curated_Name": ""
         },
         {
             "talent": 61,
-            "rewards": "Lava Hunter Volcanic Module"
+            "rewards": "Lava Hunter Volcanic Module",
+            "Curated_Name": ""
         },
         {
             "talent": 62,
-            "rewards": "Lava Hunter Scorch Attachment"
+            "rewards": "Lava Hunter Scorch Attachment",
+            "Curated_Name": ""
         },
         {
             "talent": 63,
-            "rewards": "Hammerhead Axe"
+            "rewards": "Hammerhead Axe",
+            "Curated_Name": ""
         },
         {
             "talent": 64,
-            "rewards": "Hammerhead Swamp Module"
+            "rewards": "Hammerhead Swamp Module",
+            "Curated_Name": ""
         },
         {
             "talent": 65,
-            "rewards": "Hammerhead Slime Attachment"
+            "rewards": "Hammerhead Slime Attachment",
+            "Curated_Name": ""
         },
         {
             "talent": 66,
-            "rewards": "Hammerhead Grenade"
+            "rewards": "Hammerhead Grenade",
+            "Curated_Name": ""
         },
         {
             "talent": 67,
-            "rewards": "Hammerhead Trophy Coil, Hammerhead Trophy Habitat, Hammerhead Vial Trophy"
+            "rewards": "Hammerhead Trophy Coil, Hammerhead Trophy Habitat, Hammerhead Vial Trophy",
+            "Curated_Name": ""
         },
         {
             "talent": 68,
-            "rewards": "Epoxy"
+            "rewards": "Epoxy",
+            "Curated_Name": ""
         },
         {
             "talent": 69,
-            "rewards": "Giant Scorpion Thorn Module"
+            "rewards": "Giant Scorpion Thorn Module",
+            "Curated_Name": ""
         },
         {
             "talent": 70,
-            "rewards": "Giant Scorpion Thorns Attachment"
+            "rewards": "Giant Scorpion Thorns Attachment",
+            "Curated_Name": ""
         },
         {
             "talent": 71,
-            "rewards": "Scorpion Fishing Rod"
+            "rewards": "Scorpion Fishing Rod",
+            "Curated_Name": ""
         },
         {
             "talent": 72,
-            "rewards": "Scorpion Crossbow"
+            "rewards": "Scorpion Crossbow",
+            "Curated_Name": ""
         },
         {
             "talent": 73,
-            "rewards": "Giant Scorpion Trophy, Scorpion Seat, Hanging Scorpion Trophy, Scorpion Tail Trophy"
+            "rewards": "Giant Scorpion Trophy, Scorpion Seat, Hanging Scorpion Trophy, Scorpion Tail Trophy",
+            "Curated_Name": ""
         },
         {
             "talent": 74,
-            "rewards": "Black Wolf Wounding Attachment"
+            "rewards": "Black Wolf Wounding Attachment",
+            "Curated_Name": ""
         },
         {
             "talent": 75,
-            "rewards": "Black Wolf Shield"
+            "rewards": "Black Wolf Shield",
+            "Curated_Name": ""
         },
         {
             "talent": 76,
-            "rewards": "Black Wolf Head Armor, Black Wolf Chest Armor, Black Wolf Arm Armor, Black Wolf Leg Armor, Black Wolf Feet Armor"
+            "rewards": "Black Wolf Head Armor, Black Wolf Chest Armor, Black Wolf Feet Armor, Black Wolf Arm Armor, Black Wolf Legs Armor",
+            "Curated_Name": ""
         },
         {
             "talent": 77,
-            "rewards": "Black Wolf Claw Trap"
+            "rewards": "Black Wolf Claw Trap",
+            "Curated_Name": ""
         },
         {
             "talent": 78,
-            "rewards": "Black Wolf Forest Module"
+            "rewards": "Black Wolf Forest Module",
+            "Curated_Name": ""
         },
         {
             "talent": 79,
-            "rewards": "Running Black Wolf Trophy, Howling Black Wolf Trophy, Sitting Black Wolf Trophy"
+            "rewards": "Running Black Wolf Trophy, Howling Black Wolf Trophy, Sitting Black Wolf Trophy",
+            "Curated_Name": ""
         },
         {
             "talent": 80,
-            "rewards": "Full Sandworm Trophy, Sandworm Brazier, Full Sandworm Brazier, Sandworm Trophy"
+            "rewards": "Full Sandworm Trophy, Sandworm Brazier, Full Sandworm Brazier, Sandworm Trophy",
+            "Curated_Name": ""
         },
         {
             "talent": 81,
-            "rewards": "Sandworm Floor, Sandworm Wall, Sandworm Angled, Sandworm Roof/Ramp, Sandworm Beam"
+            "rewards": "Sandworm Floor, Sandworm Wall, Sandworm Wall Angled, Sandworm Roof/Ramp, Sandworm Beam",
+            "Curated_Name": ""
         },
         {
             "talent": 82,
-            "rewards": "Sandworm Roof Corner, Sandworm Halfpitches, Sandworm Halfpieces"
+            "rewards": "Sandworm Roof Corner, Sandworm Halfpitches, Sandworm Halfpieces",
+            "Curated_Name": ""
         },
         {
             "talent": 83,
-            "rewards": "Sandworm Desert Module"
+            "rewards": "Sandworm Desert Module",
+            "Curated_Name": ""
         },
         {
             "talent": 84,
-            "rewards": "Sandworm Plating Attachment"
+            "rewards": "Sandworm Plating Attachment",
+            "Curated_Name": ""
         },
         {
             "talent": 85,
-            "rewards": "Caveworm Head Armor, Caveworm Chest Armor, Caveworm Arms Armor, Caveworm Leg Armor, Caveworm Feet Armor"
+            "rewards": "Caveworm Head Armor, Caveworm Chest Armor, Caveworm Arms Armor, Caveworm Leg Armor, Caveworm Feet Armor",
+            "Curated_Name": ""
         },
         {
             "talent": 86,
-            "rewards": "First character created"
+            "rewards": "Homestead Passive Talent Refund",
+            "Curated_Name": "Homestead Passive Talent Refund (first character created)"
         },
         {
             "talent": 87,
-            "rewards": "Arctic Head Armor"
+            "rewards": "Arctic Head Armor (Frostfoot)",
+            "Curated_Name": ""
         },
         {
             "talent": 88,
-            "rewards": "Grants 2 Extra Character Talent Points, Checkered Flag"
+            "rewards": "Checkered Flag, Ely SQ",
+            "Curated_Name": "Grants 2 Extra Character Talent Points, Checkered Flag"
         },
         {
             "talent": 89,
-            "rewards": "Grants 3 Extra Character Talent Points, Bastion Head Armor, Bastion Armor Chest, Bastion Armor Arms, Bastion Armor Legs, Bastion Armor Feet"
+            "rewards": "Bastion Head Armor, Bastion Armor Chest, Bastion Armor Arms, Bastion Armor Legs, Bastion Armor Feet, Ely Story 6",
+            "Curated_Name": "Grants 3 Extra Character Talent Points, Bastion Head Armor, Bastion Armor Chest, Bastion Armor Arms, Bastion Armor Legs, Bastion Armor Feet"
         },
         {
             "talent": 90,
-            "rewards": "Hazmat Head Armor, Hazmat Chest Armor, Hazmat Arm Armor, Hazmat Leg Armor, Hazmat Feet Armor"
+            "rewards": "Hazmat Head Armor, Hazmat Chest Armor, Hazmat Arm Armor, Hazmat Leg Armor, Hazmat Feet Armor",
+            "Curated_Name": ""
         },
         {
             "talent": 91,
-            "rewards": "Sandwym Queen Lantern, Sandwym Queen Backpack, Sandwym Queen Bow"
+            "rewards": "Sandwyrm Queen Lantern, Sandwyrm Queen Backpack, Sandwyrm Queen Bow",
+            "Curated_Name": ""
+        },
+        {
+            "talent": 92,
+            "rewards": "GrantedBlueprint Sandwyrm Trophies",
+            "Curated_Name": ""
         },
         {
             "talent": 93,
-            "rewards": "Onion Farming Packet, Garlic Farming Packet, Truffle Farming Packet"
+            "rewards": "Onion Farming Packet, Garlic Farming Packet, Truffle Farming Packet",
+            "Curated_Name": ""
+        },
+        {
+            "talent": 94,
+            "rewards": "GrantedWorkshop LandingPads",
+            "Curated_Name": ""
         },
         {
             "talent": 95,
-            "rewards": "Level 30 Boost Consumed (Elysium) - Turn off to enable use the Level 30 Boost"
+            "rewards": "Elysium Level Boost Claimed",
+            "Curated_Name": "Level 30 Boost Consumed (Elysium) - Turn off to enable use the Level 30 Boost"
         },
         {
             "talent": 96,
-            "rewards": "Prototype Hoverframe"
+            "rewards": "Prototype Hoverframe",
+            "Curated_Name": ""
         },
         {
             "talent": 97,
-            "rewards": "Scouts Arctic Envirosuit"
+            "rewards": "Scouts Arctic Envirosuit",
+            "Curated_Name": ""
         },
         {
             "talent": 98,
-            "rewards": "Scouts Submachine Gun"
+            "rewards": "Scouts Submachine Gun",
+            "Curated_Name": ""
         },
         {
             "talent": 99,
-            "rewards": "9mm Uranium Round, 12-Guage Uranium Shell, 7.62mm Uranium Round, 5.56mm Uranium Round"
+            "rewards": "9mm Uranium Round, 12-Gauge Uranium Shell, 7.62mm Uranium Round, 5.56mm Uranium Round",
+            "Curated_Name": ""
         }
     ],
-    "Workshop_Category_Weights": {
-        "Envirosuits": 1,
-        "Armor": 2
-    },
     "Workshop_Talents": {
-        "Envirosuits": {
-            "First Cohort Envirosuit": "Workshop_Deluxe_Envirosuit",
-            "Xigo S5-II Envirosuit": "Workshop_Envirosuit",
-            "Xigo \"Gustav\" S5 Envirosuit": "Workshop_Envirosuit_6",
-            "Xigo S5-X Envirosuit": "Workshop_Envirosuit_1",
-            "Xigo \"Fermi\" S5 Envirosuit": "Workshop_Envirosuit_5",
-            "Xigo \"Duo\" S5 Envirosuit": "Workshop_Envirosuit_3",
-            "Xigo \"Hark\" S5 Envirosuit": "Workshop_Envirosuit_7",
-            "Shengong \"Bihu\" Envirosuit": "Workshop_Envirosuit_Shengong",
-            "Shengong \"Dongtian\" Envirosuit": "Workshop_Envirosuit_Shengong2",
-            "Inarus \"Lua\" Envirosuit": "Workshop_Envirosuit_Inaris",
-            "Larkwell \"Haulier\" Envirosuit": "Workshop_Envirosuit_Larkwell_Alpha",
-            "Larkwell \"Bulwark\" Envirosuit": "Workshop_Envirosuit_Larkwell_Bravo",
-            "Scouts Arctic Envirosuit": "Workshop_Envirosuit_Scout"
-        },
-        "Armor": {
-            "Naneo Head Armor": "Workshop_Carbon_Head",
-            "Naneo Arms Armor": "Workshop_Carbon_Arms",
-            "Naneo Chest Armor": "Workshop_Carbon_Chest",
-            "Naneo Legs Armor": "Workshop_Carbon_Legs",
-            "Naneo Feet Armor": "Workshop_Carbon_Feet",
-            "CX-400 Head Armor": "Workshop_Carbon_Helmet_Beta",
-            "CX-400 Arms Armor": "Workshop_Carbon_Arms_Beta",
-            "CX-400 Chest Armor": "Workshop_Carbon_Chest_Beta",
-            "CX-400 Legs Armor": "Workshop_Carbon_Legs_Beta",
-            "CX-400 Feet Armor": "Workshop_Carbon_Feet_Beta",
-            "ST-700 Head Armor": "Workshop_Carbon_Helmet_Alpha",
-            "ST-700 Arms Armor": "Workshop_Carbon_Arms_Alpha",
-            "ST-700 Chest Armor": "Workshop_Carbon_Chest_Alpha",
-            "ST-700 Legs Armor": "Workshop_Carbon_Legs_Alpha",
-            "ST-700 Feet Armor": "Workshop_Carbon_Feet_Alpha",
-            "Larkwell Martinez Tachyon Head Armor": "Workshop_Larkwell_Armor_Alpha_Head",
-            "Larkwell Martinez Tachyon Arms Armor": "Workshop_Larkwell_Armor_Alpha_Arms",
-            "Larkwell Martinez Tachyon Chest Armor": "Workshop_Larkwell_Armor_Alpha_Chest",
-            "Larkwell Martinez Tachyon Legs Armor": "Workshop_Larkwell_Armor_Alpha_Legs",
-            "Larkwell Martinez Tachyon Feet Armor": "Workshop_Larkwell_Armor_Alpha_Feet",
-            "LM Beastmaster Head Armor": "Workshop_Larkwell_Armor_Black_Head",
-            "LM Beastmaster Arms Armor": "Workshop_Larkwell_Armor_Black_Arms",
-            "LM Beastmaster Chest Armor": "Workshop_Larkwell_Armor_Black_Chest",
-            "LM Beastmaster Legs Armor": "Workshop_Larkwell_Armor_Black_Legs",
-            "LM Beastmaster Feet Armor": "Workshop_Larkwell_Armor_Black_Feet",
-            "Stabilization Head Armor": "Workshop_Bulky_Armor_Head",
-            "Stabilization Arms Armor": "Workshop_Bulky_Armor_Arms",
-            "Stabilization Chest Armor": "Workshop_Bulky_Armor_Chest",
-            "Stabilization Legs Armor": "Workshop_Bulky_Armor_Legs",
-            "Stabilization Feet Armor": "Workshop_Bulky_Armor_Feet"
-        },
-        "Backpacks": {
-            "Survival Backpack": "Workshop_Survival_Backpack",
-            "Larkwell Martinez Mercenary Backpack": "Workshop_Larkwell_Backpack_Alpha",
-            "Larkwell Martinez Tactical Backpack": "Workshop_Larkwell_Backpack_Beta",
-            "Gatherer's Backpack": "Workshop_Mining_Backpack",
-            "Biomore Backpack": "Workshop_Backpack_Medic",
-            "Archer's Backpack": "Workshop_Archery_Backpack",
-            "Xenon Backpack": "Workshop_Backpack_Hunter",
-            "Ion Backpack": "Workshop_Backpack_Tech",
-            "Culinex Backpack": "Workshop_Backpack_Chef",
-            "Cultivar Backpack": "Workshop_Backpack_Farmers",
-            "Solar Backpack": "Workshop_Backpack_Solar",
-            "Explorer Backpack": "Workshop_Backpack_Explorers"
-        },
-        "Modules": {
-            "Mass Dampener Module": "Workshop_Module_Movement",
-            "Lowburn Module": "Workshop_Module_Fire_Resistance",
-            "Patcher I Module": "Workshop_Module_Slots",
-            "Detoxifier Module": "Workshop_Module_Poison_Resistence",
-            "Patcher II Module": "Workshop_Module_Slots2",
-            "Adlift Module": "Workshop_Module_Carry_Weight",
-            "Doseup Module": "Workshop_Module_Consumption",
-            "Oxygen Consumption Module": "Workshop_Module_Oxygen",
-            "Food Consumption Module": "Workshop_Module_Food",
-            "Water Consumption Module": "Workshop_Module_Water",
-            "Projectile Highlight Module": "Workshop_Module_Highlight",
-            "Night Module": "Workshop_Module_Night",
-            "Healing Boost Module": "Workshop_Module_Beta",
-            "Stamina Regen Module": "Workshop_Module_StaminaRegen",
-            "Exposure Resist Module": "Workshop_Module_ExposureResist",
-            "Item Wear Module": "Workshop_Module_ItemWear",
-            "Strength Boost Module": "Workshop_Module_Alpha",
-            "Animal Healthbar Module": "Workshop_Module_New_1",
-            "Animal Highlighting Module": "Workshop_Module_New_2",
-            "World Boss Module": "Workshop_Module_World_Boss",
-            "Melee Module": "Workshop_Module_Melee",
-            "Kickfall Module": "Workshop_Module_Fall_Damage",
-            "Suit Conditioning Module": "Workshop_Module_Temp",
-            "Heat Resist Module": "Workshop_Module_HeatResist",
-            "Cold Resist Module": "Workshop_Module_ColdResist",
-            "Survival Module": "Workshop_Module_Extremes",
-            "Fisher's Module": "Workshop_Module_Fishing",
-            "Pheromone Module": "Workshop_Module_Taming",
-            "Take Damage Module": "Workshop_Module_TamedDamage",
-            "Miner's Module": "Workshop_Module_Caving",
-            "Protection Module": "Workshop_Module_Wounds",
-            "Radiation Protection Module": "Workshop_Module_Radiation"
-        },
-        "Gadgets": {
-            "MXC Firewhacker": "Workshop_Firewhacker_Printed",
-            "Advanced Deep Mining Ore Scanner": "Workshop_Meta_Scanner",
-            "Inaris Flashlight": "Workshop_Flashlight",
-            "Shengong \"Hulu\" Canteen": "Workshop_Canteen_Shengong",
-            "Shengong \"Liwei\" O2 Tank": "Workshop_Oxygen_Tank_Shengong",
-            "Fish": "Workshop_Meta_Fishfinder",
-            "Larkwell Martinez Heated Canteen": "Workshop_Heated_Canteen_Larkwell",
-            "Larkwell Martinez Oxygen Tank": "Workshop_Oxygen_Tank_Larkwell",
-            "Beast": "Workshop_Meta_CreatureScanner",
-            "Workshop Repair Kit Bundle": "Workshop_Workshop_Repair",
-            "Inaris Powerbank": "Workshop_Powerbank",
-            "Sinotai Dropship Recall Beacon": "Workshop_Dropship_Beacon"
-        },
         "Axes": {
+            "Shengong \"Heike\" Axe": "Workshop_Axe_Shengong_Alpha",
             "MXC Axe": "Workshop_Axe_Printed",
             "Shengong \"Sen\" Axe": "Workshop_Axe_Shengong_Beta",
-            "Shengong \"Heike\" Axe": "Workshop_Axe_Shengong_Alpha",
             "Shengong \"Lie\" Axe": "Workshop_Axe_Shengong_Charlie",
+            "Inaris \"Dias\" Axe": "Workshop_Axe_Inaris_Alpha",
             "Larkwell Martinez Axe": "Workshop_Axe_Larkwell",
-            "Inara \"Dias\" Axe": "Workshop_Axe_Inaris_Alpha",
-            "Inara \"Dawn\" Axe": "Workshop_Axe_Inaris_Delta",
-            "Inara \"Sali\" Axe": "Workshop_Axe_Inaris_Bravo",
-            "Inara \"Ersa\" Axe": "Workshop_Axe_Inaris_Charlie",
-            "Shengong CY7 Axe": "Workshop_Axe_Shengong_Echo"
+            "Shengong CY7 Axe": "Workshop_Axe_Shengong_Echo",
+            "Inaris \"Sali\" Axe": "Workshop_Axe_Inaris_Bravo",
+            "Inaris \"Dawn\" Axe": "Workshop_Axe_Inaris_Delta",
+            "Inaris \"Ersa\" Axe": "Workshop_Axe_Inaris_Charlie"
         },
         "Pickaxes": {
-            "MXC Pickaxe": "Workshop_Pickaxe_Shengong",
             "Shengong \"Dong\" Pickaxe": "Workshop_Pickaxe_Shengong_Beta",
+            "MXC Pickaxe": "Workshop_Pickaxe_Shengong",
             "Shengong \"Kuang\" Pickaxe": "Workshop_Pickaxe_Shengong_Alpha",
-            "Shengong \"Sui Shi\" Pickaxe": "Workshop_Pickaxe_Shengong_Delta",
             "Shengong \"Jushi\" Pickaxe": "Workshop_Pickaxe_Shengong_Charlie",
+            "Shengong \"Sui Shi\" Pickaxe": "Workshop_Pickaxe_Shengong_Delta",
             "Inaris \"Neves\" Pickaxe": "Workshop_Pickaxe_Inaris_Alpha",
             "Larkwell Martinez Pickaxe": "Workshop_Pickaxe_Larkwell",
-            "Inaris \"Night\" Pickaxe": "Workshop_Pickaxe_Inaris_Bravo",
             "Inaris \"Viridian\" Pickaxe": "Workshop_Pickaxe_Inaris_Charlie",
+            "Inaris \"Night\" Pickaxe": "Workshop_Pickaxe_Inaris_Bravo",
             "Inaris \"Claret\" Pickaxe": "Workshop_Pickaxe_Inaris_Delta",
             "Shengong UT5 Pickaxe": "Workshop_Pickaxe_Shengong_Echo"
         },
         "Knives": {
+            "Shengong \"Daokou\" Knife": "Workshop_Knife_Shengong_Beta",
             "MXC Knife": "Workshop_Knife_Printed",
             "Shengong \"Qie\" Knife": "Workshop_Knife_Shengong_Alpha",
-            "Shengong \"Daukou\" Knife": "Workshop_Knife_Shengong_Beta",
-            "Shengong \"Shui\" Knife": "Workshop_Knife_Shengong_Beta_0",
             "Shengong \"Sichou\" Knife": "Workshop_Knife_Shengong_Charlie",
+            "Shengong \"Shui\" Knife": "Workshop_Knife_Shengong_Beta_0",
             "Inaris \"Ventura\" Knife": "Workshop_Pickaxe_Shengong_Delta_2",
             "Larkwell Martinez Knife": "Workshop_Knife_Larkwell",
+            "Shengong DL7 Knife": "Workshop_Knife_Shengong_Echo",
             "Inaris \"Shade\" Knife": "Workshop_Axe_Knife_Inaris_Bravo",
             "Inaris \"Cerulean\" Knife": "Workshop_Knife_Inaris_Delta",
             "Inaris \"Crimson\" Knife": "Workshop_Knife_Inaris_Charlie",
-            "Shengong DL7 Knife": "Workshop_Knife_Shengong_Echo"
+            "Workshop Knife Inaris Delta 0": "Workshop_Knife_Inaris_Delta_0"
+        },
+        "Envirosuits": {
+            "Xigo S5-X Envirosuit": "Workshop_Envirosuit_1",
+            "Xigo \"Duo\" S5 Envirosuit": "Workshop_Envirosuit_3",
+            "First Cohort Envirosuit": "Workshop_Deluxe_Envirosuit",
+            "Shengong \"Bihu\" Envirosuit": "Workshop_Envirosuit_Shengong",
+            "Xigo S5-II Envirosuit": "Workshop_Envirosuit",
+            "Shengong \"Dongtian\" Envirosuit": "Workshop_Envirosuit_Shengong2",
+            "Xigo \"Gustav\" S5 Envirosuit": "Workshop_Envirosuit_6",
+            "Xigo \"Fermi\" S5 Envirosuit": "Workshop_Envirosuit_5",
+            "Xigo \"Hark\" S5 Envirosuit": "Workshop_Envirosuit_7",
+            "Inaris \"Lua\" Envirosuit": "Workshop_Envirosuit_Inaris",
+            "Larkwell \"Haulier\" Envirosuit": "Workshop_Envirosuit_Larkwell_Alpha",
+            "Larkwell \"Bulwark\" Envirosuit": "Workshop_Envirosuit_Larkwell_Bravo",
+            "Scouts Arctic Envirosuit": "Workshop_Envirosuit_Scout"
+        },
+        "Consumables": {
+            "MicroMeal": "Workshop_Food",
+            "Shengong \"Yeying\" Bandage": "Workshop_Bandage_Shengong",
+            "Antibiotic Vaccine I": "Workshop_Antibiotic_Vaccine_Alpha",
+            "Anti-parasitic Vaccine I": "Workshop_Antiparasitic_Vaccine_Alpha",
+            "Blood Thinning Vaccine I": "Workshop_Blood_Thinning_Vaccine_Alpha",
+            "Anti-poison Vaccine I": "Workshop_Antipoison_Vaccine_Alpha",
+            "Go": "Workshop_Soda_Consumable",
+            "Endurogel": "Workshop_Stamina_Gel",
+            "Oxygel": "Workshop_Oxygen_Gel",
+            "UltraMeal": "Workshop_Super_Food",
+            "Antibiotic Vaccine II": "Workshop_Antibiotic_Vaccine_Beta",
+            "Antibiotic Vaccine III": "Workshop_Antibiotic_Vaccine_Charlie",
+            "Anti-parasitic Vaccine II": "Workshop_Antiparasitic_Vaccine_Beta",
+            "Anti-parasitic Vaccine III": "Workshop_Antiparasitic_Vaccine_Charlie",
+            "Anti-poison Vaccine III": "Workshop_Antipoison_Vaccine_Charlie",
+            "Anti-poison Vaccine II": "Workshop_Antipoison_Vaccine_Beta",
+            "Blood Thinning Vaccine II": "Workshop_Blood_Thinning_Vaccine_Beta",
+            "Blood Thinning Vaccine III": "Workshop_Blood_Thinning_Vaccine_Charlie",
+            "Xigo Puri-tab": "Workshop_Purification_Tablet",
+            "Xigo Quick-Fix Bundle": "Workshop_Dressing_Kit",
+            "Xigo SplintX Bundle": "Workshop_Splint_Kit",
+            "Anti-Radiation Injection": "Workshop_AntiRadiation"
+        },
+        "Modules": {
+            "Detoxifier Module": "Workshop_Module_Poison_Resistence",
+            "DoseUp Module": "Workshop_Module_Consumption",
+            "KickFall Module": "Workshop_Module_Fall_Damage",
+            "Mass Dampener Module": "Workshop_Module_Movement",
+            "AdLift Module": "Workshop_Module_Carry_Weight",
+            "Patcher I Module": "Workshop_Module_Slots",
+            "Patcher II Module": "Workshop_Module_Slots2",
+            "Lowburn Module": "Workshop_Module_Fire_Resistance",
+            "Animal Healthbar Module": "Workshop_Module_New_1",
+            "Animal Highlighting Module": "Workshop_Module_New_2",
+            "Healing Boost Module": "Workshop_Module_Beta",
+            "Strength Boost Module": "Workshop_Module_Alpha",
+            "World Boss Module": "Workshop_Module_World_Boss",
+            "Suit Conditioning Module": "Workshop_Module_Temp",
+            "Protection Module": "Workshop_Module_Wounds",
+            "Fisher's Module": "Workshop_Module_Fishing",
+            "Survival Module": "Workshop_Module_Extremes",
+            "Miner's Module": "Workshop_Module_Caving",
+            "Pheromone Module": "Workshop_Module_Taming",
+            "Food Consumption Module": "Workshop_Module_Food",
+            "Oxygen Consumption Module": "Workshop_Module_Oxygen",
+            "Water Consumption Module": "Workshop_Module_Water",
+            "Tame Damage Module": "Workshop_Module_TamedDamage",
+            "Melee Module": "Workshop_Module_Melee",
+            "Heat Resist Module": "Workshop_Module_HeatResist",
+            "Cold Resist Module": "Workshop_Module_ColdResist",
+            "Exposure Resist Module": "Workshop_Module_ExposureResist",
+            "Item Wear Module": "Workshop_Module_ItemWear",
+            "Night Module": "Workshop_Module_Night",
+            "Projectile Highlight Module": "Workshop_Module_Highlight",
+            "Stamina Regen Module": "Workshop_Module_StaminaRegen",
+            "Radiation Protection Module": "Workshop_Module_Radiation"
         },
         "Spears": {
-            "MXC Spear": "Workshop_Spear_Printed",
-            "Shengong \"XingXing\" Spear": "Workshop_Spear_Shengong_Alpha",
             "Shengong \"Gong Bu\" Spear": "Workshop_Spear_Shengong_Beta",
+            "MXC Spear": "Workshop_Spear_Printed",
+            "Shengong \"Xingxing\" Spear": "Workshop_Spear_Shengong_Alpha",
             "Shengong \"Dida\" Spear": "Workshop_Spear_Shengong_Charlie",
             "Shengong \"Jiju\" Spear": "Workshop_Spear_Shengong_Delta",
             "Inaris \"Gris\" Spear": "Workshop_Pickaxe_Shengong_Delta_1",
             "Larkwell Martinez Spear": "Workshop_Spear_Larkwell",
             "Inaris \"Agua\" Spear": "Workshop_Spear_Inaris_Bravo",
-            "Inaris \"Coibalt\" Spear": "Workshop_Spear_Inaris_Charlie",
+            "Inaris \"Cobalt\" Spear": "Workshop_Spear_Inaris_Charlie",
             "Inaris \"Dusk\" Spear": "Workshop_Pickaxe_Inaris_Delta_0",
             "Shengong PF1 Spear": "Workshop_Spear_Shengong_Echo"
+        },
+        "Bows": {
+            "Shengong \"Ji\" Bow": "Workshop_Bow_Shengong_Beta",
+            "Shengong \"Wenhe\" Arrow Bundle": "Workshop_Arrow_Shengong",
+            "MXC Venom Arrow Bundle": "Workshop_Arrow_Printed_Alpha",
+            "MXC Nerve Arrow Bundle": "Workshop_Arrow_Printed_Beta",
+            "MXC Flange Arrow Bundle": "Workshop_Arrow_Printed_Charlie",
+            "Shengong \"Jijing\" Bow": "Workshop_Bow_Shengong_Alpha",
+            "Shengong \"Zhang Hu\" Bow": "Workshop_Bow_Shengong_Charlie",
+            "Inaris \"Aruda\" Arrow Bundle": "Workshop_Arrow_Inaris_Alpha",
+            "Larkwell Martinez Compound Bow": "Workshop_Bow_Larkwell",
+            "Larkwell Arrow Bundle": "Workshop_Arrow_Larkwell_Standard",
+            "Larkwell Ballistic Arrow Bundle": "Workshop_Arrow_Larkwell_Ballistic",
+            "Larkwell Bleed Arrow Bundle": "Workshop_Arrow_Larkwell_Bleed",
+            "Larkwell Tazer Arrow Bundle": "Workshop_Arrow_Larkwell_Tazer",
+            "Shengong HS2 Bow": "Workshop_Bow_Shengong_Delta",
+            "Shengong CZ4 Bow": "Workshop_Bow_Shengong_Echo",
+            "Inaris \"Rouge\" Arrow Bundle": "Workshop_Arrow_Inaris_Bravo",
+            "Inaris \"Netch\" Arrow Bundle": "Workshop_Arrow_Inaris_Delta",
+            "Inaris \"Biana\" Arrow Bundle": "Workshop_Arrow_Inaris_Charlie"
+        },
+        "Gadgets": {
+            "Shengong \"Hulu\" Canteen": "Workshop_Canteen_Shengong",
+            "Shengong \"Liwei\" O2 Tank": "Workshop_Oxygen_Tank_Shengong",
+            "MXC Fire Whacker": "Workshop_Firewhacker_Printed",
+            "Advanced Deep Mining Ore Scanner": "Workshop_Meta_Scanner",
+            "Workshop Repair Kit Bundle": "Workshop_Workshop_Repair",
+            "Sinotai Dropship Recall Beacon": "Workshop_Dropship_Beacon",
+            "FISH": "Workshop_Meta_Fishfinder",
+            "Larkwell Martinez Heated Canteen": "Workshop_Heated_Canteen_Larkwell",
+            "Larkwell Martinez Oxygen Tank": "Workshop_Oxygen_Tank_Larkwell",
+            "BEAST": "Workshop_Meta_CreatureScanner",
+            "Inaris Flashlight": "Workshop_Flashlight",
+            "Inaris Powerbank": "Workshop_Powerbank",
+            "Inaris Lantern": "Workshop_Lantern"
+        },
+        "Hammers": {
+            "Shengong \"Akira\" Hammer": "Workshop_Hammer_Shengong_Beta",
+            "Shengong \"Tetsuo\" Hammer": "Workshop_Hammer_Shengong_Alpha",
+            "MXC Hammer": "Workshop_Hammer_Printed",
+            "Larkwell Martinez Hammer": "Workshop_Hammer_Larkwell"
+        },
+        "Armor": {
+            "Naneo Head Armor": "Workshop_Carbon_Head",
+            "Naneo Chest Armor": "Workshop_Carbon_Chest",
+            "Naneo Arms Armor": "Workshop_Carbon_Arms",
+            "Naneo Legs Armor": "Workshop_Carbon_Legs",
+            "Naneo Feet Armor": "Workshop_Carbon_Feet",
+            "CX-400 Head Armor": "Workshop_Carbon_Helmet_Beta",
+            "CX-400 Arms Armor": "Workshop_Carbon_Arms_Beta",
+            "CX-400 Chest Armor": "Workshop_Carbon_Chest_Beta",
+            "CX-400 Feet Armor": "Workshop_Carbon_Feet_Beta",
+            "CX-400 Legs Armor": "Workshop_Carbon_Legs_Beta",
+            "ST-700 Head Armor": "Workshop_Carbon_Helmet_Alpha",
+            "ST-700 Arms Armor": "Workshop_Carbon_Arms_Alpha",
+            "ST-700 Chest Armor": "Workshop_Carbon_Chest_Alpha",
+            "ST-700 Feet Armor": "Workshop_Carbon_Feet_Alpha",
+            "ST-700 Legs Armor": "Workshop_Carbon_Legs_Alpha",
+            "Tachyon Feet Armor": "Workshop_Larkwell_Armor_Alpha_Feet",
+            "Tachyon Legs Armor": "Workshop_Larkwell_Armor_Alpha_Legs",
+            "Tachyon Arm Armor": "Workshop_Larkwell_Armor_Alpha_Arms",
+            "Tachyon Chest Armor": "Workshop_Larkwell_Armor_Alpha_Chest",
+            "Tachyon Head Armor": "Workshop_Larkwell_Armor_Alpha_Head",
+            "Beastmaster Feet Armor": "Workshop_Larkwell_Armor_Black_Feet",
+            "Beastmaster Leg Armor": "Workshop_Larkwell_Armor_Black_Legs",
+            "Beastmaster Arm Armor": "Workshop_Larkwell_Armor_Black_Arms",
+            "Beastmaster Chest Armor": "Workshop_Larkwell_Armor_Black_Chest",
+            "Beastmaster Head Armor": "Workshop_Larkwell_Armor_Black_Head",
+            "Deepground Feet Armor": "Workshop_Larkwell_Armor_White_Feet",
+            "Deepground Leg Armor": "Workshop_Larkwell_Armor_White_Legs",
+            "Deepground Arm Armor": "Workshop_Larkwell_Armor_White_Arms",
+            "Deepground Chest Armor": "Workshop_Larkwell_Armor_White_Chest",
+            "Deepground Head Armor": "Workshop_Larkwell_Armor_White_Head",
+            "Stabilization Feet Armor": "Workshop_Bulky_Armor_Feet",
+            "Stabilization Leg Armor": "Workshop_Bulky_Armor_Legs",
+            "Stabilization Arm Armor": "Workshop_Bulky_Armor_Arms",
+            "Stabilization Chest Armor": "Workshop_Bulky_Armor_Chest",
+            "Stabilization Head Armor": "Workshop_Bulky_Armor_Head"
+        },
+        "Raw Resources": {
+            "UDA Comet Coal Resource Supply": "Workshop_Coal_Fuel",
+            "UDA Wood Resource Supply": "Workshop_Resource_Pack_Wood",
+            "UDA Stone Resource Supply": "Workshop_Resource_Pack_Stone",
+            "UDA Oxite Resource Supply": "Workshop_Resource_Pack_Oxite",
+            "UDA Silica Ore Resource Supply": "Workshop_Resource_Pack_Silica",
+            "UDA Sulfur Resource Supply": "Workshop_Resource_Pack_Sulfur",
+            "UDA Iron Ore Resource Supply": "Workshop_Resource_Pack_Sulfur_0",
+            "UDA Copper Ore Resource Supply": "Workshop_Resource_Pack_Copper",
+            "UDA Gold Ore Resource Supply": "Workshop_Resource_Pack_Gold",
+            "UDA Aluminium Ore Resource Supply": "Workshop_Resource_Pack_Aluminium",
+            "UDA Platinum Ore Resource Supply": "Workshop_Resource_Pack_Platinum",
+            "UDA Titanium Ore Resource Supply": "Workshop_Resource_Pack_Titanium",
+            "UDA Dirt Resource Supply": "Workshop_Resource_Pack_Dirt",
+            "UDA Scoria Resource Supply": "Workshop_Resource_Pack_Scoria",
+            "UDA Obsidian Resource Supply": "Workshop_Resource_Pack_Obsidian",
+            "UDA Clay Resource Supply": "Workshop_Resource_Pack_Clay",
+            "UDA Limestone Resource Supply": "Workshop_Resource_Pack_Limestone",
+            "UDA Lithium Ore Resource Supply": "Workshop_Resource_Pack_Lithium",
+            "UDA Crystallized Ruby Resource Supply": "Workshop_Resource_Pack_Ruby"
+        },
+        "Deployables": {
+            "MXC Campfire": "Workshop_Campfire_Printed",
+            "MXC Furnace": "Workshop_Furnace_Printed",
+            "MXC Crate": "Workshop_Crate_Printed",
+            "MXC Fuel Canister": "Workshop_Meta_Biofuel",
+            "MXC Cot": "Workshop_Printed_Cot",
+            "MXC Hydrazine Canister": "Workshop_Hydrazine_Canister",
+            "MXC Camping Cooker": "Workshop_Hydrazine_Cooker",
+            "MXC Camping Heater": "Workshop_Hydrazine_Heater",
+            "MXC Refined Oil Canister": "Workshop_Meta_Oil",
+            "MXC Oxite Dissolver": "Workshop_Oxite_Dissolver_Printed",
+            "MXC Dehumidifier": "Workshop_Hydrazine_Dehumidifer"
+        },
+        "Backpacks": {
+            "Survival Backpack": "Workshop_Survival_Backpack",
+            "Archer's Backpack": "Workshop_Archery_Backpack",
+            "Gatherer's Backpack": "Workshop_Mining_Backpack",
+            "Larkwell Martinez Tactical Backpack": "Workshop_Larkwell_Backpack_Beta",
+            "Larkwell Martinez Mercenary Backpack": "Workshop_Larkwell_Backpack_Alpha",
+            "Explorer Backpack": "Workshop_Backpack_Explorers",
+            "Culinex Backpack": "Workshop_Backpack_Chef",
+            "Ion Backpack": "Workshop_Backpack_Tech",
+            "Cultivar Backpack": "Workshop_Backpack_Farmers",
+            "Biomore Backpack": "Workshop_Backpack_Medic",
+            "Xenon Backpack": "Workshop_Backpack_Hunter",
+            "Solar Backpack": "Workshop_Backpack_Solar"
+        },
+        "Farming": {
+            "Corn Farming Packet": "Workshop_Seed_Corn",
+            "Pumpkin Farming Packet": "Workshop_Seed_Pumpkin",
+            "Squash Farming Packet": "Workshop_Seed_Squash",
+            "Carrot Farming Packet": "Workshop_Seed_Carrot",
+            "Mushroom Farming Packet": "Workshop_Seed_Mushroom",
+            "Berry Farming Packet": "Workshop_Seed_Berry",
+            "Wheat Farming Packet": "Workshop_Seed_Wheat",
+            "Watermelon Farming Packet": "Workshop_Seed_Watermelon",
+            "Bean Farming Packet": "Workshop_Seed_Beans",
+            "Rhubarb Farming Packet": "Workshop_Seed_Rhubarb",
+            "Kumara Farming Packet": "Workshop_Seed_Kumara",
+            "Avocado Farming Packet": "Workshop_Seed_Avocado",
+            "Strawberry Farming Packet": "Workshop_Seed_Strawberry",
+            "Aeroponic Crop Plot": "Workshop_Crop_Plot",
+            "Fiber Farming Packet": "Workshop_Seed_Fiber",
+            "Cocoa Farming Packet": "Workshop_Seed_Cocao",
+            "Tomato Farming Packet": "Workshop_Seed_Tomato",
+            "Reed Farming Packet": "Workshop_Seed_Reed",
+            "Potato Farming Packet": "Workshop_Seed_Potato",
+            "Yeast Farming Packet": "Workshop_Seed_Yeast",
+            "Tea Farming Packet": "Workshop_Seed_GreenTea",
+            "Lily Farming Packet": "Workshop_Seed_Lily",
+            "Gorse Farming Packet": "Workshop_Seed_WildTea",
+            "Coffee Farming Packet": "Workshop_Seed_Coffee",
+            "Sugar Cane Farming Packet": "Workshop_Seed_SugarCane",
+            "The Excavator": "Workshop_Shovel",
+            "Coconut Farming Packet": "Workshop_Seed_Coconut",
+            "Bramble Farming Packet": "Workshop_Seed_Bramble",
+            "Kiwi Fruit Farming Packet": "Workshop_Seed_SugarCane_0",
+            "Banana Farming Packet": "Workshop_Seed_Banana",
+            "Onion Farming Packet": "Workshop_Seed_Onion",
+            "Agave Farming Packet": "Workshop_Seed_Agave",
+            "Prickly Pear Farming Packet": "Workshop_Seed_PricklyPear",
+            "Garlic Farming Packet": "Workshop_Seed_Garlic",
+            "Truffle Farming Packet": "Workshop_Seed_Truffle",
+            "Beehive Starter Kit": "Workshop_Beehive_Kit"
         },
         "Sickles": {
             "MXC Sickle": "Workshop_Sickle_Printed",
@@ -1210,198 +1797,106 @@
             "Inaris \"Scorch\" Sickle": "Workshop_Sickle_Inaris_02",
             "Inaris \"Icy\" Sickle": "Workshop_Sickle_Inaris_03"
         },
-        "Hammers": {
-            "MXC Hammer": "Workshop_Hammer_Printed",
-            "Shengong \"Akira\" Hammer": "Workshop_Hammer_Shengong_Beta",
-            "Shengong \"Tetsuo\" Hammer": "Workshop_Hammer_Shengong_Alpha",
-            "Larkwell Martinez Hammer": "Workshop_Hammer_Larkwell"
-        },
-        "Bows": {
-            "Shengong \"Jijing\" Bow": "Workshop_Bow_Shengong_Alpha",
-            "Shengong \"Ji\" Bow": "Workshop_Bow_Shengong_Beta",
-            "Shengong \"Zhang Hu\" Bow": "Workshop_Bow_Shengong_Charlie",
-            "Larkwell Martinez Bow": "Workshop_Bow_Larkwell",
-            "Shengong HS2 Bow": "Workshop_Bow_Shengong_Delta",
-            "Shengong CZ4 Bow": "Workshop_Bow_Shengong_Echo",
-            "Shengong \"Ji\" Arrow Bundle": "Workshop_Arrow_Shengong",
-            "MXC Venom Arrow Bundle": "Workshop_Arrow_Printed_Alpha",
-            "MXC Flange Arrow Bundle": "Workshop_Arrow_Printed_Charlie",
-            "MXC Nerve Arrow Bundle": "Workshop_Arrow_Printed_Beta",
-            "Inaris \"Aruda\" Arrow Bundle": "Workshop_Arrow_Inaris_Alpha",
-            "Larkwell Arrow Bundle": "Workshop_Arrow_Larkwell_Standard",
-            "Larkwell Ballistic Arrow Bundle": "Workshop_Arrow_Larkwell_Ballistic",
-            "Larkwell Tazer Arrow Bundle": "Workshop_Arrow_Larkwell_Tazer",
-            "Larkwell Bleed Arrow Bundle": "Workshop_Arrow_Larkwell_Bleed",
-            "Inaris \"Rouge\" Arrow Bundle": "Workshop_Arrow_Inaris_Bravo",
-            "Inaris \"Biana\" Arrow Bundle": "Workshop_Arrow_Inaris_Charlie",
-            "Inaris \"Netch\" Arrow Bundle": "Workshop_Arrow_Inaris_Delta"
-        },
-        "Crossbows": {
-            "Inaris \"Rapid\" Crossbow": "Workshop_Crossbow_Inaris_A",
-            "Inaris \"Heavy\" Crossbow": "Workshop_Crossbow_Inaris_B",
-            "Inaris \"Lune\" Crossbow": "Workshop_Crossbow_Inaris_C",
-            "Inaris \"Sole\" Crossbow": "Workshop_Crossbow_Inaris_D",
-            "Larkwell Bolt Bundle": "Workshop_Larkwell_Bolt_Standard",
-            "Larkwell Piercing Bolt Bundle": "Workshop_Larkwell_Bolt_Piercing",
-            "Larkwell Charged Bolt Bundle": "Workshop_Larkwell_Bolt_Electroshock",
-            "Larkwell Explosive Bolt Bundle": "Workshop_Larkwell_Bolt_Explosive"
-        },
-        "Firearms": {
-            "Chac \"Sentinel\" Pistol": "Workshop_CHAC_Pistol",
-            "Chac \"Boomstick\" Shotgun": "Workshop_CHAC_Shotgun",
-            "Chac \"Sovereign\" Rifle": "Workshop_CHAC_Rifle",
-            "9MM Chac Ammo Box": "Workshop_Pistol_Ammo",
-            "12.7 MM Chac Ammo Box": "Workshop_Sniper_Ammo",
-            "12-Gauge Chac Ammo Box": "Workshop_Shotgun_Ammo",
-            "12.7 MM Chac Incendiary Ammo Box": "Workshop_Sniper_Incendiary_Ammo",
-            "7.62MM Chac Ammo Box": "Workshop_Rifle_Round",
-            "Sawblade Workshop Bundle": "Workshop_Sawblades",
-            "5.56MM Chac Ammo Box": "Workshop_AssaultRifle_Round"
-        },
-        "Deployables": {
-            "MXC Fuel Cannister": "Workshop_Meta_Biofuel",
-            "MXC Cot": "Workshop_Printed_Cot",
-            "MXC Campfire": "Workshop_Campfire_Printed",
-            "MXC Refined Oil Cannister": "Workshop_Meta_Oil",
-            "MXC Crate": "Workshop_Crate_Printed",
-            "MXC Oxite Dissolver": "Workshop_Oxite_Dissolver_Printed",
-            "MXC Hydrazine Cannister": "Workshop_Hydrazine_Canister",
-            "MXC Camping Cooker": "Workshop_Hydrazine_Cooker",
-            "MXC Furnace": "Workshop_Furnace_Printed",
-            "MXC Camping Heater": "Workshop_Hydrazine_Heater"
-        },
-        "Farming": {
-            "Aeroponic Crop Plot": "Workshop_Crop_Plot",
-            "The Excavator": "Workshop_Shovel",
-            "Beehive Starter Kit": "Workshop_Beehive_Kit",
-            "Carrot Farming Packet": "Workshop_Seed_Carrot",
-            "Watermelon Farming Packet": "Workshop_Seed_Watermelon",
-            "Berry Farming Packet": "Workshop_Seed_Berry",
-            "Corn Farming Packet": "Workshop_Seed_Corn",
-            "Squash Farming Packet": "Workshop_Seed_Squash",
-            "Pumpkin Farming Packet": "Workshop_Seed_Pumpkin",
-            "Wheat Farming Packet": "Workshop_Seed_Wheat",
-            "Bean Farming Packet": "Workshop_Seed_Beans",
-            "Avocado Farming Packet": "Workshop_Seed_Avocado",
-            "Kumara Farming Packet": "Workshop_Seed_Kumara",
-            "Mushroom Farming Packet": "Workshop_Seed_Mushroom",
-            "Rhubarb Farming Packet": "Workshop_Seed_Rhubarb",
-            "Gorse Farming Packet": "Workshop_Seed_WildTea",
-            "Reed Farming Packet": "Workshop_Seed_Reed",
-            "Strawberry Farming Packet": "Workshop_Seed_Strawberry",
-            "Fiber Farming Packet": "Workshop_Seed_Fiber",
-            "Cocoa Farming Packet": "Workshop_Seed_Cocao",
-            "Lily Farming Packet": "Workshop_Seed_Lily",
-            "Yeast Farming Packet": "Workshop_Seed_Yeast",
-            "Coffee Farming Packet": "Workshop_Seed_Coffee",
-            "Tea Farming Packet": "Workshop_Seed_GreenTea",
-            "Bramble Farming Packet": "Workshop_Seed_Bramble",
-            "Sugar Cane Farming Packet": "Workshop_Seed_SugarCane",
-            "Kiwi Fruit Farming Packet": "Workshop_Seed_SugarCane_0",
-            "Coconut Farming Packet": "Workshop_Seed_Coconut",
-            "Potato Farming Packet": "Workshop_Seed_Potato",
-            "Tomato Farming Packet": "Workshop_Seed_Tomato",
-            "Banana Farming Packet": "Workshop_Seed_Banana",
-            "Agave Farming Packet": "Workshop_Seed_Agave",
-            "Prickly Pear Farming Packet": "Workshop_Seed_PricklyPear",
-            "Garlic Farming Packet": "Workshop_Seed_Garlic",
-            "Truffle Farming Packet": "Workshop_Seed_Truffle",
-            "Onion Farming Packet": "Workshop_Seed_Onion"
-        },
-        "Consumables": {
-            "Micromeal": "Workshop_Food",
-            "Shengong \"Yeying\" Bandage": "Workshop_Bandage_Shengong",
-            "Xigo Puri-Tab": "Workshop_Purification_Tablet",
-            "Ultrameal": "Workshop_Super_Food",
-            "Xigo Splinxt Bundle": "Workshop_Splint_Kit",
-            "Xigo Quick-Fix Bundle": "Workshop_Dressing_Kit",
-            "Oxygel": "Workshop_Oxygen_Gel",
-            "Endurogel": "Workshop_Stamina_Gel",
-            "Go": "Workshop_Soda_Consumable",
-            "Anti-Radiation Injection": "Workshop_AntiRadiation",
-            "Anti-Parasitic Vaccine I": "Workshop_Antiparasitic_Vaccine_Alpha",
-            "Anti-Parasitic Vaccine II": "Workshop_Antiparasitic_Vaccine_Beta",
-            "Anti-Parasitic Vaccine III": "Workshop_Antiparasitic_Vaccine_Charlie",
-            "Anti-Poison Vaccine I": "Workshop_Antipoison_Vaccine_Alpha",
-            "Anti-Poison Vaccine II": "Workshop_Antipoison_Vaccine_Beta",
-            "Anti-Poison Vaccine III": "Workshop_Antipoison_Vaccine_Charlie",
-            "Blood-Thinning Vaccine I": "Workshop_Blood_Thinning_Vaccine_Alpha",
-            "Blood-Thinning Vaccine II": "Workshop_Blood_Thinning_Vaccine_Beta",
-            "Blood-Thinning Vaccine III": "Workshop_Blood_Thinning_Vaccine_Charlie",
-            "Antibiotic Vaccine I": "Workshop_Antibiotic_Vaccine_Alpha",
-            "Antibiotic Vaccine II": "Workshop_Antibiotic_Vaccine_Beta",
-            "Antibiotic Vaccine III": "Workshop_Antibiotic_Vaccine_Charlie"
-        },
         "Extraction": {
             "IC-001 Radar": "Workshop_Meta_Radar",
             "IC-001 Extractor": "Workshop_Meta_Extractor",
             "IC-001 Prototype Power Source": "Workshop_Meta_Power_Source"
         },
-        "Raw Resources": {
-            "UDA Stone Resource Supply": "Workshop_Resource_Pack_Stone",
-            "UDA Oxite Resource Supply": "Workshop_Resource_Pack_Oxite",
-            "UDA Iron Ore Resource Supply": "Workshop_Resource_Pack_Sulfur_0",
-            "UDA Clay Resource Supply": "Workshop_Resource_Pack_Clay",
-            "UDA Limestone Resource Supply": "Workshop_Resource_Pack_Limestone",
-            "UDA Wood Resource Supply": "Workshop_Resource_Pack_Wood",
-            "UDA Silica Ore Resource Supply": "Workshop_Resource_Pack_Silica",
-            "UDA Copper Ore Resource Supply": "Workshop_Resource_Pack_Copper",
-            "UDA Scoria Resource Supply": "Workshop_Resource_Pack_Scoria",
-            "UDA Lithium Ore Resource Supply": "Workshop_Resource_Pack_Lithium",
-            "UDA Dirt Resource Supply": "Workshop_Resource_Pack_Dirt",
-            "UDA Sulfur Resource Supply": "Workshop_Resource_Pack_Sulfur",
-            "UDA Gold Ore Resource Supply": "Workshop_Resource_Pack_Gold",
-            "UDA Obsidian Resource Supply": "Workshop_Resource_Pack_Obsidian",
-            "UDA Crystalized Ruby Resource Supply": "Workshop_Resource_Pack_Ruby",
-            "UDA Comet Coal Resource Supply": "Workshop_Coal_Fuel",
-            "UDA Aluminium Ore Resource Supply": "Workshop_Resource_Pack_Aluminium",
-            "UDA Platinum Ore Resource Supply": "Workshop_Resource_Pack_Platinum",
-            "UDA Titanium Ore Resource Supply": "Workshop_Resource_Pack_Titanium"
+        "Crossbows": {
+            "Inaris \"Rapid\" Crossbow": "Workshop_Crossbow_Inaris_A",
+            "Inaris \"Heavy\" Crossbow": "Workshop_Crossbow_Inaris_B",
+            "Larkwell Bolt Bundle": "Workshop_Larkwell_Bolt_Standard",
+            "Inaris \"Lune\" Crossbow": "Workshop_Crossbow_Inaris_C",
+            "Inaris \"Sole\" Crossbow": "Workshop_Crossbow_Inaris_D",
+            "Larkwell Piercing Bolt Bundle": "Workshop_Larkwell_Bolt_Piercing",
+            "Larkwell Charged Bolt Bundle": "Workshop_Larkwell_Bolt_Electroshock",
+            "Larkwell Explosive Bolt Bundle": "Workshop_Larkwell_Bolt_Explosive"
+        },
+        "Firearms": {
+            "CHAC \"Boomstick\" Shotgun": "Workshop_CHAC_Shotgun",
+            "CHAC \"Sentinel\" Pistol": "Workshop_CHAC_Pistol",
+            "CHAC \"Sovereign\" Rifle": "Workshop_CHAC_Rifle",
+            "9mm CHAC Ammo Box": "Workshop_Pistol_Ammo",
+            "12-Gauge CHAC Shell Box": "Workshop_Shotgun_Ammo",
+            "12.7mm CHAC Ammo Box": "Workshop_Sniper_Ammo",
+            "7.62mm CHAC Ammo Box": "Workshop_Rifle_Round",
+            "5.56mm CHAC Ammo Box": "Workshop_AssaultRifle_Round",
+            "12.7mm CHAC Incendiary Ammo Box": "Workshop_Sniper_Incendiary_Ammo",
+            "Sawblade Workshop Bundle": "Workshop_Sawblades"
+        },
+        "Creatures": {
+            "Cryogenically Frozen Chick (Female)": "Workshop_Creature_Chicken",
+            "Cryogenically Frozen Lamb (Female)": "Workshop_Creature_Sheep",
+            "Cryogenically Frozen Brown Horse": "Workshop_Creature_Horse_A1",
+            "Cryogenically Frozen Golden Labrador": "Workshop_Creature_Dog_A1",
+            "Cryogenically Frozen Grey Tabby Cat": "Workshop_Creature_Cat_A1",
+            "Cryogenically Frozen Black Horse": "Workshop_Creature_Horse_A2",
+            "Cryogenically Frozen Chocolate Labrador": "Workshop_Creature_Dog_A2",
+            "Cryogenically Frozen Orange Tabby Cat": "Workshop_Creature_Cat_A2",
+            "Cryogenically Frozen White Horse": "Workshop_Creature_Horse_A3",
+            "Cryogenically Frozen Black Cat": "Workshop_Creature_Cat_A3",
+            "Cryogenically Frozen German Shepherd": "Workshop_Creature_Dog_B1",
+            "Cryogenically Frozen Panda German Shepherd": "Workshop_Creature_Dog_B2",
+            "Cryogenically Frozen Pug": "Workshop_Creature_Dog_C1",
+            "Cryogenically Frozen Tan Laika": "Workshop_Creature_Dog_D1",
+            "Cryogenically Frozen Brown Laika": "Workshop_Creature_Dog_D2",
+            "Cryogenically Frozen Calf (Female)": "Workshop_Creature_Cow",
+            "Cryogenically Frozen Chick (Male)": "Workshop_Creature_Rooster",
+            "Cryogenically Frozen Calf (Male)": "Workshop_Creature_Bull",
+            "Cryogenically Frozen French Bulldog": "Workshop_Creature_Dog_C2",
+            "Cryogenically Frozen Lamb (Male)": "Workshop_Creature_Ram",
+            "Cryogenically Frozen Himalayan Seal Point Cat": "Workshop_Creature_Cat_B",
+            "Cryogenically Frozen Tortoise Shell Ragdoll Cat": "Workshop_Creature_Cat_C",
+            "Cryogenically Frozen Border Collie": "Workshop_Creature_Dog_E",
+            "Cryogenically Frozen Piglet (Female)": "Workshop_Creature_Pig",
+            "Cryogenically Frozen Piglet (Male)": "Workshop_Creature_Pig_2",
+            "Cryogenically Frozen White Long-Haired Bunny": "Workshop_Creature_Bunny_A1",
+            "Cryogenically Frozen Black Long-Haired Bunny": "Workshop_Creature_Bunny_A2",
+            "Cryogenically Frozen Brown Tortoise": "Workshop_Creature_Tortoise_A1",
+            "Cryogenically Frozen Spotted Tortoise": "Workshop_Creature_Tortoise_A2",
+            "Cryogenically Frozen Red Fox": "Workshop_Creature_Fox_A1",
+            "Cryogenically Frozen White Fox": "Workshop_Creature_Fox_A2",
+            "Cryogenically Frozen Spotted Lizard": "Workshop_Creature_Lizard_A1",
+            "Cryogenically Frozen Blue Lizard": "Workshop_Creature_Lizard_A2",
+            "Cryogenically Frozen Brown Fox": "Workshop_Creature_Fox_A3",
+            "Cryogenically Frozen Green Lizard": "Workshop_Creature_Lizard_A3",
+            "Cryogenically Frozen Grey Lizard": "Workshop_Creature_Lizard_A4",
+            "Cryogenically Frozen Red Lizard": "Workshop_Creature_Lizard_A5",
+            "Cryogenically Frozen Striped Lizard": "Workshop_Creature_Lizard_A6",
+            "Cryogenically Frozen Yellow Lizard": "Workshop_Creature_Lizard_A7",
+            "Cryogenically Frozen Mottled Lizard": "Workshop_Creature_Lizard_A8",
+            "Cryogenically Frozen Ghost Lizard": "Workshop_Creature_Lizard_A9",
+            "Cryogenically Frozen Orange Tortoise": "Workshop_Creature_Tortoise_A3",
+            "Cryogenically Frozen Green Tortoise": "Workshop_Creature_Tortoise_A4",
+            "Cryogenically Frozen Spotted Bunny": "Workshop_Creature_Bunny_B"
+        },
+        "Norex": {
+            "Defensive Combat Inhaler": "Workshop_Biolab_Inhaler_Scorpion",
+            "Cave Survival Inhaler": "Workshop_Biolab_Inhaler_RockGolem",
+            "Heat Survival Inhaler": "Workshop_Biolab_Inhaler_Sandworm",
+            "Noxious Mining Inhaler": "Workshop_Biolab_Inhaler_Hammerhead",
+            "Cold Survival Inhaler": "Workshop_Biolab_Inhaler_IceMammoth",
+            "Regenerative Combat Inhaler": "Workshop_Biolab_Inhaler_Alphawolf",
+            "Noxious Logging Inhaler": "Workshop_Biolab_Inhaler_SwampApe",
+            "Lava Survival Inhaler": "Workshop_Biolab_Inhaler_LavaHunter"
         },
         "Refined Resources": {
             "UDA Synthetic Enzymes Resource Supply": "Workshop_Resource_Pack_Synthetic_Enzymes"
-        },
-        "Creatures": {
-            "Cryogenically Frozen Calf (Female)": "Workshop_Creature_Cow",
-            "Cryogenically Frozen Calf (Male)": "Workshop_Creature_Bull",
-            "Cryogenically Frozen Chick (Female)": "Workshop_Creature_Chicken",
-            "Cryogenically Frozen Chick (Male)": "Workshop_Creature_Rooster",
-            "Cryogenically Frozen Lamb (Female)": "Workshop_Creature_Sheep",
-            "Cryogenically Frozen Lamb (Male)": "Workshop_Creature_Ram",
-            "Cryogenically Frozen Piglet (Female)": "Workshop_Creature_Pig",
-            "Cryogenically Frozen Piglet (Male)": "Workshop_Creature_Pig_2",
-            "Cryogenically Frozen Tan Laika": "Workshop_Creature_Dog_D1",
-            "Cryogenically Frozen Brown Laika": "Workshop_Creature_Dog_D2",
-            "Cryogenically Frozen Brown Horse": "Workshop_Creature_Horse_A1",
-            "Cryogenically Frozen Black Horse": "Workshop_Creature_Horse_A2",
-            "Cryogenically Frozen White Horse": "Workshop_Creature_Horse_A3",
-            "Cryogenically Frozen Pug": "Workshop_Creature_Dog_C1",
-            "Cryogenically Frozen German Shepherd": "Workshop_Creature_Dog_B1",
-            "Cryogenically Frozen Panda German Shepherd": "Workshop_Creature_Dog_B1",
-            "Cryogenically Frozen French Bulldog": "Workshop_Creature_Dog_C2",
-            "Cryogenically Frozen Golden Labrador": "Workshop_Creature_Dog_A1",
-            "Cryogenically Frozen Chocolate Labrador": "Workshop_Creature_Dog_A2",
-            "Cryogenically Frozen Border Collie": "Workshop_Creature_Dog_E",
-            "Cryogenically Frozen Grey Tabby Cat": "Workshop_Creature_Cat_A1",
-            "Cryogenically Frozen Orange Tabby Cat": "Workshop_Creature_Cat_A2",
-            "Cryogenically Frozen Black Cat": "Workshop_Creature_Cat_A3",
-            "Cryogenically Frozen Himalayan Seal Point Cat": "Workshop_Creature_Cat_B",
-            "Cryogenically Frozen Tortoise Shell Ragdoll Cat": "Workshop_Creature_Cat_C"
         },
         "Creature Equipment": {
             "Quick Tamer Saddle": "Workshop_Creature_Saddle_Quick_Tame",
             "Overrider Saddle": "Workshop_Creature_Overrider",
             "Carrier Saddle": "Workshop_Creature_Carrier"
-        },
-        "Norex": {
-            "Regenerative Combat Inhaler": "Workshop_Biolab_Inhaler_Alphawolf",
-            "Heat Survival Inhaler": "Workshop_Biolab_Inhaler_Sandworm",
-            "Defensive Combat Inhaler": "Workshop_Biolab_Inhaler_Scorpion",
-            "Cave Survival Inhaler": "Workshop_Biolab_Inhaler_RockGolem",
-            "Noxious Logging Inhaler": "Workshop_Biolab_Inhaler_SwampApe",
-            "Cold Survival Inhaler": "Workshop_Biolab_Inhaler_IceMammoth",
-            "Lava Survival Inhaler": "Workshop_Biolab_Inhaler_LavaHunter",
-            "Noxious Mining Inhaler": "Workshop_Biolab_Inhaler_Hammerhead"
         }
+    },
+    "General_Account_Unlocked_Flags": [ 3, 4, 95 ],
+    "Map_Display_Weights": {
+        "Olympus": 1,
+        "Styx": 2,
+        "Prometheus": 3,
+        "Elysium": 4,
+        "Great Hunts: Quarrite": 5,
+        "Great Hunts: Rimetusk": 6,
+        "Great Hunts: Garganutan": 7
     }
 }

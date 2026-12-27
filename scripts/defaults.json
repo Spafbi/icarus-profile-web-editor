@@ -1,0 +1,12 @@
+{
+    "General_Account_Unlocked_Flags": [ 3, 4, 95 ],
+    "Map_Display_Weights": {
+        "Olympus": 1,
+        "Styx": 2,
+        "Prometheus": 3,
+        "Elysium": 4,
+        "Great Hunts: Quarrite": 5,
+        "Great Hunts: Rimetusk": 6,
+        "Great Hunts: Garganutan": 7
+    }
+}
