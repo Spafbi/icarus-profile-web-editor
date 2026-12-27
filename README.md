@@ -26,9 +26,9 @@ To preserve the intended experience, **consider saving this tool for bug recover
 - **Missing currencies are handled.** Any supported currency absent from your file is displayed as `0` and is injected (with the value you set) the moment you edit it.
 - **Quick tools.** Each currency has `+N`, `Set N`, and `Reset` helpers, where `N` is per-currency in the `MetaResources` key of `data.json` (defaults: +100 / Set 999,999).
 - **Unlock flag toggles.** A list of general account unlock flags (from `data.json`'s `General_Account_Unlocked_Flags`), each labeled with a human-readable description (looked up from its `Unlocked_Flags` catalogue). Toggling a flag on adds its value to `UnlockedFlags` (inserted at its sorted position); toggling it off removes it. Flags present in your file but absent from the catalogue are preserved untouched.
-- **Completed Missions.** Missions are grouped per map (shown as sub-tabs); marking one completed adds its talent RowName to `Talents` and any unlock flags it grants to `UnlockedFlags`, and unmarking removes both.
+- **Completed Missions.** Missions are grouped per map (shown as sub-tabs); marking one completed adds its talent RowName — all of them, for a mission that rewards several talents — to `Talents` and any unlock flags it grants to `UnlockedFlags`, and unmarking removes both.
 - **Workshop Unlocks.** Workshop blueprints are grouped by category (shown as sub-tabs); toggling one on adds its talent RowName to `Talents` at rank 1, exactly the way mission talents are recorded, and toggling it off removes it.
-- **Data-driven catalogues.** Currency names, the unlock-flag list, its descriptions, the mission lists, and the workshop blueprint lists all live in the single `data.json` file in the project root, so entries can be added or removed per game update without touching the app code.
+- **Data-driven catalogues.** Currency names, the unlock-flag list, its descriptions, the mission lists, and the workshop blueprint lists all live in the single `data.json` file in the project root, so entries can be added or removed per game update without touching the app code. Catalogue entries may carry a non-empty `Curated_Name`, which is shown in place of the data-mined `name` / `mission` / `rewards` values.
 - **Exact export.** Downloads a `Profile.json` (case-sensitive) serialized with 2-space indentation.
 
 ### Supported currencies
@@ -51,7 +51,7 @@ The **list of flags** shown under *General Account Unlocks* comes from the `Gene
 "General_Account_Unlocked_Flags": [ 3, 4, 95 ]
 ```
 
-Each flag's **description** is looked up from `data.json`'s `Unlocked_Flags` catalogue by matching the flag value to its `talent`; the matching `rewards` text is what the UI displays. Add or remove flag values in `General_Account_Unlocked_Flags` as the game evolves, and add or edit the matching `talent` / `rewards` entries in `Unlocked_Flags` to change what is shown.
+Each flag's **description** is looked up from `data.json`'s `Unlocked_Flags` catalogue by matching the flag value to its `talent`; the matching `rewards` text is what the UI displays — unless the entry carries a non-empty `Curated_Name`, which takes precedence. Add or remove flag values in `General_Account_Unlocked_Flags` as the game evolves, and curate a flag's description via its `Curated_Name` field.
 
 | Flag value | Description (from `Unlocked_Flags`) |
 | ---------- | ---------------------------------------- |
@@ -61,7 +61,7 @@ Each flag's **description** is looked up from `data.json`'s `Unlocked_Flags` cat
 
 ### Workshop unlocks
 
-Workshop blueprints live in the `Workshop_Talents` key of `data.json`, grouped by category (currently **Envirosuits** and **Armor**). Each category maps a display name to a talent RowName, e.g.:
+Workshop blueprints live in the `Workshop_Talents` key of `data.json`, grouped by category (following the game's talent trees). Each category maps a display name to a talent RowName, e.g.:
 
 ```json
 "Workshop_Talents": {
@@ -75,7 +75,7 @@ Workshop blueprints live in the `Workshop_Talents` key of `data.json`, grouped b
 }
 ```
 
-Categories are ordered by `Workshop_Category_Weights` (ascending). Toggling a blueprint on adds its talent to the profile's `Talents` list at rank 1.
+Categories are shown in the natural order they appear in `data.json`. Toggling a blueprint on adds its talent to the profile's `Talents` list at rank 1.
 
 ---
 
@@ -83,13 +83,100 @@ Categories are ordered by `Workshop_Category_Weights` (ascending). Toggling a bl
 
 All user-facing value lists live in the single `data.json` file in the project root — **edit it, commit, and push; no code changes needed.**
 
-- **`MetaResources`** — one entry per currency: `{ "name": <display name>, "addStep": <amount added by the "+N" button>, "setMax": <value written by the "Set N" button> }`. Remove an entry to hide a currency from the UI (it will still pass through the file untouched); add an entry to expose a new one. `addStep` / `setMax` are optional and fall back to `100` / `999999`. The manual count field is not limited by these — existing counts above `setMax` are preserved.
-- **`General_Account_Unlocked_Flags`** — the list of toggleable general account flags shown under *General Account Unlocks*. It is a plain JSON array of integer flag values: `[ 3, 4, 95 ]`. Add a value as a new flag is identified; remove one for a flag the game has retired.
-- **`Unlocked_Flags`** — the human-readable text behind unlock flags: an array of `{ "talent": <flag value>, "rewards": <display text> }`. The *General Account Unlocks* labels and mission reward chips are resolved by matching a flag value to `talent` and using its `rewards`; a flag with no matching entry falls back to `Flag <value>`.
-- **`Mission_Talents`** — the *Completed Missions* list, keyed by map (each map becomes a sub-tab): `{ "<Map>": [ { "mission": <name>, "talent": <RowName>, "UnlockedFlags": [<flag values>] } ] }`. `UnlockedFlags` is optional — those flags are granted/revoked together with the mission's talent.
-- **`Map_Display_Weights`** — maps a map name to its sort position (ascending) among the *Completed Missions* sub-tabs; maps without a weight sort last.
-- **`Workshop_Talents`** — the *Workshop Unlocks* list, keyed by category (each category becomes a sub-tab): `{ "<Category>": { "<Display name>": "<RowName>" } }`.
-- **`Workshop_Category_Weights`** — maps a category name to its sort position (ascending) among the *Workshop Unlocks* sub-tabs; categories without a weight sort last.
+- **`MetaResources`** — one entry per currency: `{ "name": <mined display name>, "Curated_Name": <optional override, see below>, "addStep": <amount added by the "+N" button>, "setMax": <value written by the "Set N" button> }`. `addStep` / `setMax` are optional and fall back to `100` / `999999`. The manual count field is not limited by these — existing counts above `setMax` are preserved.
+- **`General_Account_Unlocked_Flags`** — the list of toggleable general account flags shown under *General Account Unlocks*. It is a plain JSON array of integer flag values: `[ 3, 4, 95 ]`. Source of truth: `scripts/defaults.json` — the mining script syncs it into `data.json` on every create/update run.
+- **`Unlocked_Flags`** — the human-readable text behind unlock flags: an array of `{ "talent": <flag value>, "rewards": <mined text>, "Curated_Name": <optional override> }`. The *General Account Unlocks* labels and mission reward chips are resolved by matching a flag value to `talent`; a flag with no matching entry falls back to `Flag <value>`.
+- **`Mission_Talents`** — the *Completed Missions* list, keyed by map (each map becomes a sub-tab): `{ "<Map>": [ { "mission": <mined display name>, "talent": <RowName>, "Talents": [<RowNames>], "Curated_Name": <optional override>, "UnlockedFlags": [<flag values>] } ] }`. `mission` is the in-game display name mined from the `DropName` of the `D_ProspectList` row referencing the mission, kept as mined (e.g. `ENCLAVE`); the mission RowName itself is not stored — `talent` carries the RowName the toggles act on. `Talents` is optional and only present when the mission rewards several talents (e.g. Styx `OMPHALOS`: Expedition + Exploration) — the mission is then a single entry, and toggling it grants/revokes every listed talent (the row counts as completed only when all are present). `UnlockedFlags` is optional — those flags are granted/revoked together with the mission's talent(s). A `Curated_Name` that matches the mined `mission` except for case adds nothing, so the scripts empty it on every run.
+- **`Map_Display_Weights`** — maps a map name to its sort position (ascending) among the *Completed Missions* sub-tabs; maps without a weight sort last. Source of truth: `scripts/defaults.json`.
+- **`Workshop_Talents`** — the *Workshop Unlocks* list, keyed by category (each category becomes a sub-tab): `{ "<Category>": { "<Display name>": "<RowName>" } }`. Categories follow the game's talent trees and are shown in the order they appear in `data.json`; the display name is the data-mined item name — to curate it, edit the key.
+
+### `Curated_Name` — preserving human curation
+
+The mining scripts rebuild `MetaResources`, `Mission_Talents`, and `Unlocked_Flags` from the game data on every run, and sync `General_Account_Unlocked_Flags` / `Map_Display_Weights` from `scripts/defaults.json`. The only per-entry curation that survives a rebuild is the `Curated_Name` field: the scripts never overwrite it, and the web UI displays it in place of the mined `name` / `mission` / `rewards` values whenever it is non-empty. To curate a name, set (or edit) the entry's `Curated_Name`; leave it `""` to show the mined value. (Mission names are mined from `D_ProspectList`'s `DropName` and kept as mined — e.g. `ENCLAVE` — so curate a mission only when its DropName is missing or you want the name restyled; a `Curated_Name` matching the mined name except for case is emptied automatically, since the UI would show the same name either way.) (`Workshop_Talents` entries are plain display-name → RowName maps, so curating there means editing the display-name key.)
+
+### Automatic refresh from a game install
+
+Most of the catalogue can be re-derived from a local ICARUS install: the game
+ships its data-driven tables as plain JSON in `Icarus/Content/Data/data.pak`
+(the runtime source of the game's `IcarusDataTables` plugin). The scripts in
+`scripts/` extract that pak and merge the results back into `data.json`:
+
+```bash
+pip install -r scripts/requirements.txt        # needs `repak` (pak v11 + Oodle)
+# PEP 668 distros (Bazzite/Fedora/…): add --user --break-system-packages
+
+# review what would change (recommended after every game update):
+python3 scripts/mine_icarus_data.py "<Icarus install dir>" --dry-run -v
+
+# merge for real:
+python3 scripts/mine_icarus_data.py "<Icarus install dir>"
+```
+
+For a concrete Steam install directory, either path style works:
+
+```bash
+# Linux:
+python3 scripts/mine_icarus_data.py ~/.local/share/Steam/steamapps/common/Icarus --dry-run -v
+
+# Windows (cmd or PowerShell):
+py -3 scripts\mine_icarus_data.py "C:\Program Files (x86)\Steam\steamapps\common\Icarus" --dry-run -v
+```
+
+The argument is the install root — the folder containing `Icarus.exe`,
+`Engine/` and `Icarus/`. Use `--sections meta,missions,flags,workshop` to
+refresh only some sections, `--data-json` to target another file, and
+`--extract-dir` to keep the extracted JSON tables for inspection.
+
+`--defaults` writes **`data.defaults.json`** instead of touching `data.json`:
+the four catalogue sections built from the game data alone (data.json is
+neither read nor updated). Useful as a pristine baseline to diff against
+after a game update.
+
+`scripts/defaults.json` holds the editor-choice maps
+(`General_Account_Unlocked_Flags`, `Map_Display_Weights`). Whenever
+`data.json` is created or updated — including when it doesn't exist yet and
+is created from scratch — keys that are missing or differ are synced in from
+it (override the path with `--defaults-json`).
+
+`repak` ships prebuilt wheels for Windows x64, Linux and macOS (CPython
+3.10+); its proprietary Oodle runtime library is downloaded on first use,
+so the very first extraction needs network access once (or point
+`REPAK_OODLE_PATH` at a local copy).
+
+**Rebuild rules** (the four game-derived sections are always replaced with
+the mined data; the only curation that survives is each entry's
+`Curated_Name`, which the scripts never overwrite — and which is seeded
+automatically from the old `name` / `mission` / `rewards` values on the
+first run after this change):
+
+| section | game source | rule |
+|---|---|---|
+| `MetaResources` | `D_MetaCurrency` | rebuilt per row; existing `addStep`/`setMax` are kept per currency, new ones get the `100`/`999999` defaults |
+| `Mission_Talents` | `D_Talents`, `D_FactionMissions`, `D_ProspectList`, `D_AccountFlags`, `D_TalentArchetypes` | rebuilt from the game per map (talents match case-insensitively — the game stores `Prospect_Styx_*`/`Prospect_Pro_*`); the four prospect trees become the `Olympus`/`Styx`/`Prometheus`/`Elysium` maps, and every `GreatHunt_*` talent tree with missions becomes a `Great Hunts: <hunt>` map — the hunt name (Quarrite / Rimetusk / Garganutan) is mined from `D_TalentArchetypes`, and Great Hunt missions reward through `GreatHuntReward`, sharing their RowName with the talent; each entry's `mission` is the in-game display name mined from the referencing `D_ProspectList` row's `DropName` (kept as mined, e.g. `GH_Ape_B` → `ENCLAVE`, falling back to the mission RowName when no DropName exists); `UnlockedFlags` are derived from each flag's `RewardedFromMissions`; brand-new talents reuse the `Curated_Name` of a sibling entry for the same faction mission; a `Curated_Name` matching the mined display name except for case is emptied; a mission whose `TalentsRewarded` lists several talents becomes one entry carrying them all in a `Talents` array; a talent rewarded by several missions resolves to the mission its own `ExtraData` prospect row references (e.g. `Prospect_OLY_Omni_Exploration` → `SPIRIT WALK`, not `SNOWBLIND`); when no mission lists the talent at all (a game-data copy-paste bug: `ELY_SQ_Wildlife` rewards `Prospect_PRO_SQ_Wildlife` instead of its own), the talent's `ExtraData` still names its mission (`Prospect_ELY_SQ_Wildlife` → `WILDLIFE SPECIALIST`) |
+| `Unlocked_Flags` | `D_AccountFlags` | flag value = 0-based row index in the table; `rewards` texts are auto-generated from the row's reward fields (blueprints, workshop items, …) unless a `Curated_Name` overrides them in the UI |
+| `Workshop_Talents` | `D_Talents` (`Workshop_*` rows), `D_WorkshopItems`, item display chains | rebuilt from the game's talent trees (see `TREE_CATEGORY` in `scripts/mine_icarus_data.py`); `*Reroute*` respec talents are ignored; the display name is the mined item name — curate it by editing the key |
+| `General_Account_Unlocked_Flags`, `Map_Display_Weights` | — | editor choices from `scripts/defaults.json`; keys missing or differing in `data.json` are synced in on every run |
+
+The merge is **idempotent** (running it twice produces a byte-identical file)
+and preserves the hand-formatted style (4-space indent, inline scalar
+arrays), so `git diff data.json` after a run shows exactly what changed.
+
+**After a game update**, re-run with `--dry-run -v` and curate what the report
+flags:
+
+- mission entries falling back to their RowName because no `D_ProspectList`
+  `DropName` backs the mission (each reported as *"no D_ProspectList
+  DropName"* — curate a `Curated_Name` for those);
+- new `Workshop_*` talents whose display name fell back to a humanized
+  RowName (`*Reroute*` respec talents are ignored automatically);
+- generated `Unlocked_Flags` texts (listed with their RowNames);
+- dropped entries and display-name changes (reported with `--dry-run -v`);
+- missions re-assigned to a different rewarding mission (reported as
+  *"mission for … re-assigned"* — the stale `Curated_Name` is cleared
+  automatically, but give the new name a sanity check);
+- if the game ever *inserts* account-flag rows, every later flag value
+  shifts — spot-check a few known entries (flag `3` = Styx level boost,
+  `95` = Elysium level boost) before trusting the catalogue.
 
 ---
 

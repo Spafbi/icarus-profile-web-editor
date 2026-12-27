@@ -1,0 +1,7 @@
+# Dependencies for scripts/mine_icarus_data.py (ICARUS data mining).
+# repak: pak v11 reader with Oodle/zlib/gzip/zstd/lz4/AES support
+# (Rust bindings over trumank/repak).  Prebuilt cp310-abi3 wheels for
+# CPython >= 3.10 cover Windows x64, Linux (x86_64/aarch64) and macOS.
+# Note: the proprietary Oodle runtime is downloaded by repak on first
+# use; for offline installs point REPAK_OODLE_PATH at a local copy.
+repak>=0.2.3

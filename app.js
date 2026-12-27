@@ -16,9 +16,11 @@
   // A single data.json file in the project root holds every catalogue:
   //   MetaResources                 currency name / addStep / setMax
   //   General_Account_Unlocked_Flags  toggleable account-wide flag values
-  //   Mission_Talents                per-map list of { mission, talent, UnlockedFlags? }
+  //   Mission_Talents                per-map list of { mission, talent, Curated_Name?, UnlockedFlags? }
   //   Map_Display_Weights            map-name -> sort order for mission groups
   //   Unlocked_Flags                 flag value -> rewards text (descriptions)
+  // Catalogue entries may carry a non-empty "Curated_Name", which is shown
+  // in place of the data-mined "name" / "mission" / "rewards" values.
   var DATA_FILE = "data.json";
 
   var EXPORT_FILENAME = "Profile.json";
@@ -163,7 +165,11 @@
 
     var entry = currencyMap && currencyMap[metaRow];
     if (entry && typeof entry === "object") {
-      if (typeof entry.name === "string" && entry.name) name = entry.name;
+      // A non-empty Curated_Name wins over the data-mined name.
+      var label = (typeof entry.Curated_Name === "string" && entry.Curated_Name)
+        ? entry.Curated_Name
+        : entry.name;
+      if (typeof label === "string" && label) name = label;
       if (isFinite(Number(entry.addStep)) && Number(entry.addStep) > 0) {
         addStep = Math.round(Number(entry.addStep));
       }
@@ -249,8 +255,12 @@
       var e = arr[i];
       if (!e) continue;
       var key = Number(e.talent);
-      if (isFinite(key) && typeof e.rewards === "string" && e.rewards) {
-        map[key] = e.rewards;
+      // A non-empty Curated_Name wins over the data-mined rewards text.
+      var label = (typeof e.Curated_Name === "string" && e.Curated_Name)
+        ? e.Curated_Name
+        : e.rewards;
+      if (isFinite(key) && typeof label === "string" && label) {
+        map[key] = label;
       }
     }
     return map;
@@ -334,11 +344,13 @@
   /* ---------- Completed Missions catalogue ---------- */
   // Build the mission list grouped by map, sorted by Map_Display_Weights
   // (ascending). data.json's Mission_Talents is an object keyed by map,
-  // each value a list of { mission, talent, UnlockedFlags? } entries.
-  // Entries within a map sharing the same talent RowName are collapsed
-  // into one toggle: the first-seen mission name is kept and their
-  // UnlockedFlags are unioned, since the toggle state is driven by the
-  // RowName.
+  // each value a list of { mission, talent, Talents?, UnlockedFlags? }
+  // entries. Entries within a map sharing the same talent RowName are
+  // collapsed into one toggle: the first-seen mission name is kept and
+  // their UnlockedFlags are unioned, since the toggle state is driven by
+  // the RowName. An entry's optional Talents array lists every talent a
+  // merged multi-talent mission rewards; such a row toggles all of them
+  // and counts as completed only when all are present.
   function buildMissionGroups() {
     var weights = (catalog && catalog.Map_Display_Weights) || {};
     var byMap = (catalog && catalog.Mission_Talents) || {};
@@ -360,10 +372,26 @@
         if (!it || typeof it !== "object") continue;
         var talent = it.talent;
         if (typeof talent !== "string" || !talent) continue;
-        if (!bucket[talent]) bucket[talent] = { name: "", flags: {} };
+        if (!bucket[talent]) bucket[talent] = { name: "", flags: {}, talents: [] };
         var entry = bucket[talent];
-        if (!entry.name && typeof it.mission === "string" && it.mission) {
-          entry.name = it.mission;
+        if (entry.talents.indexOf(talent) === -1) entry.talents.push(talent);
+        // a merged multi-talent mission lists every talent it rewards in
+        // its optional Talents array; the toggle grants/revokes all of them
+        if (Array.isArray(it.Talents)) {
+          for (var k = 0; k < it.Talents.length; k++) {
+            var extraTalent = it.Talents[k];
+            if (typeof extraTalent === "string" && extraTalent &&
+                entry.talents.indexOf(extraTalent) === -1) {
+              entry.talents.push(extraTalent);
+            }
+          }
+        }
+        if (!entry.name) {
+          // A non-empty Curated_Name wins over the data-mined mission name.
+          var label = (typeof it.Curated_Name === "string" && it.Curated_Name)
+            ? it.Curated_Name
+            : it.mission;
+          if (typeof label === "string" && label) entry.name = label;
         }
         if (Array.isArray(it.UnlockedFlags)) {
           for (var f = 0; f < it.UnlockedFlags.length; f++) {
@@ -394,11 +422,29 @@
         var flags = Object.keys(e.flags)
           .map(Number)
           .sort(function (a, b) { return a - b; });
-        missions.push({ name: e.name || talentName, talent: talentName, flags: flags });
+        missions.push({ name: e.name || talentName, talent: talentName,
+                        talents: e.talents, flags: flags });
       }
       groups.push({ map: mapName, missions: missions });
     }
     return groups;
+  }
+
+  // A mission toggle acts on every talent the mission rewards: single-
+  // talent missions carry just `talent`; merged multi-talent entries list
+  // theirs in `talents`. The row counts as completed only when all of
+  // them are present in the profile.
+  function missionTalentList(mission) {
+    if (mission.talents && mission.talents.length) return mission.talents;
+    return [mission.talent];
+  }
+
+  function missionComplete(mission) {
+    var list = missionTalentList(mission);
+    for (var i = 0; i < list.length; i++) {
+      if (!isTalentPresent(list[i])) return false;
+    }
+    return true;
   }
 
   // Resolve a mission's numeric unlock flags to a flat list of reward
@@ -434,7 +480,15 @@
     if (row) row.classList.toggle("is-on", enabled);
 
     if (input.hasAttribute("data-mission-talent")) {
-      setTalent(input.getAttribute("data-mission-talent"), enabled);
+      // a merged mission toggles every talent it rewards (carried in
+      // data-mission-talents); single-talent missions carry just the one
+      var talentAttr = input.getAttribute("data-mission-talents");
+      var talentList = talentAttr
+        ? talentAttr.split(",").filter(Boolean)
+        : [input.getAttribute("data-mission-talent")];
+      for (var ti = 0; ti < talentList.length; ti++) {
+        setTalent(talentList[ti], enabled);
+      }
       var flagParts = (input.getAttribute("data-mission-flags") || "").split(",").filter(Boolean);
       for (var i = 0; i < flagParts.length; i++) {
         var n = Number(flagParts[i]);
@@ -592,7 +646,7 @@
 
   // Build one Completed Missions toggle row (switch + name + reward chips).
   function buildMissionRow(mapName, mission) {
-    var checked = isTalentPresent(mission.talent);
+    var checked = missionComplete(mission);
     var rowId = "mission-" + escapeId(mapName) + "-" + escapeId(mission.talent);
     var row = makeElement("label", {
       "class": "toggle-row" + (checked ? " is-on" : ""),
@@ -606,6 +660,9 @@
     });
     input.checked = checked;
     input.setAttribute("data-mission-talent", mission.talent);
+    if (mission.talents && mission.talents.length > 1) {
+      input.setAttribute("data-mission-talents", mission.talents.join(","));
+    }
     input.setAttribute("data-mission-flags", mission.flags.join(","));
     row.appendChild(input);
     row.appendChild(
@@ -665,7 +722,7 @@
 
       var completed = 0;
       for (var m = 0; m < group.missions.length; m++) {
-        if (isTalentPresent(group.missions[m].talent)) completed++;
+        if (missionComplete(group.missions[m])) completed++;
       }
 
       var btn = makeElement("button", {
@@ -717,7 +774,7 @@
   }
 
   // One delegated handler for all Completed Missions toggles. Marking a
-  // mission completed adds its talent RowName to Talents and its numeric
+  // mission completed adds its talent RowName(s) to Talents and its numeric
   // flags to UnlockedFlags; unmarking removes both.
   function onMissionToggleChange(e) {
     var input = e.target;
@@ -731,17 +788,13 @@
   // data.json's Workshop_Talents is an object keyed by category; each
   // category maps a display name to a talent RowName. Toggling one on adds
   // { RowName, Rank: 1 } to Talents, exactly like mission talents.
-  // Categories are sorted ascending by Workshop_Category_Weights, with
-  // first-seen order as the tie-break (mirrors the map groups).
+  // Categories are shown in the natural order they appear in data.json.
   function buildWorkshopGroups() {
-    var weights = (catalog && catalog.Workshop_Category_Weights) || {};
     var byCategory = (catalog && typeof catalog.Workshop_Talents === "object" && catalog.Workshop_Talents)
       ? catalog.Workshop_Talents
       : {};
 
     var groups = [];
-    var firstSeen = {};
-    var seq = 0;
     for (var category in byCategory) {
       if (!Object.prototype.hasOwnProperty.call(byCategory, category)) continue;
       var talentsByDisplay = byCategory[category];
@@ -759,16 +812,8 @@
       }
       if (talents.length) {
         groups.push({ category: category, talents: talents });
-        firstSeen[category] = ++seq;
       }
     }
-
-    groups.sort(function (a, b) {
-      var wa = isFinite(Number(weights[a.category])) ? Number(weights[a.category]) : Infinity;
-      var wb = isFinite(Number(weights[b.category])) ? Number(weights[b.category]) : Infinity;
-      if (wa !== wb) return wa - wb;
-      return firstSeen[a.category] - firstSeen[b.category];
-    });
     return groups;
   }
 
