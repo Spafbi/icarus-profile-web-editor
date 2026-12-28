@@ -216,7 +216,7 @@ You can jump straight to the folder:
 1. **Back up** your original `Profile.json`.
 2. Load it into the editor.
 3. Use the tabs to adjust currency values, account unlock flags, completed missions, and workshop unlocks.
-4. Click **Download Profile.json**.
+4. Click **Save Profile.json**.
 5. Keep ICARUS **running and on the title screen** (the game doesn't lock the file — no need to close it).
 6. Overwrite your original `Profile.json` with the downloaded one.
 
