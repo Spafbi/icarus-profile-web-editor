@@ -29,7 +29,7 @@ To preserve the intended experience, **consider saving this tool for bug recover
 - **Completed Missions.** Missions are grouped per map (shown as sub-tabs); marking one completed adds its talent RowName — all of them, for a mission that rewards several talents — to `Talents` and any unlock flags it grants to `UnlockedFlags`, and unmarking removes both.
 - **Workshop Unlocks.** Workshop blueprints are grouped by category (shown as sub-tabs); toggling one on adds its talent RowName to `Talents` at rank 1, exactly the way mission talents are recorded, and toggling it off removes it.
 - **Data-driven catalogues.** Currency names, the unlock-flag list, its descriptions, the mission lists, and the workshop blueprint lists all live in the single `data.json` file in the project root, so entries can be added or removed per game update without touching the app code. Catalogue entries may carry a non-empty `Curated_Name`, which is shown in place of the data-mined `name` / `mission` / `rewards` values.
-- **Exact export.** Downloads a `Profile.json` (case-sensitive) serialized with 2-space indentation.
+- **Exact export.** Saves a `Profile.json` (case-sensitive) serialized with 2-space indentation.
 
 ### Supported currencies
 

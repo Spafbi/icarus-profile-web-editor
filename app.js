@@ -1166,7 +1166,7 @@
       .filter(Boolean)
       .join("  \u00b7  ");
 
-    setStatus("Loaded " + (name || "Profile.json") + ". Adjust the values, then download.", "ok");
+    setStatus("Loaded " + (name || "Profile.json") + ". Adjust the values, then save.", "ok");
   }
 
   /* ---------- Export ---------- */
@@ -1184,10 +1184,10 @@
       a.remove();
       setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
 
-      showToast("Profile.json downloaded \u2713", "success");
+      showToast("Profile.json saved \u2713", "success");
       setStatus("Exported " + EXPORT_FILENAME + " with 2-space indentation.", "ok");
     } catch (err) {
-      showToast("Download failed" + (err && err.message ? ": " + err.message : ""), "error");
+      showToast("Save failed" + (err && err.message ? ": " + err.message : ""), "error");
       setStatus("Export failed" + (err && err.message ? " \u2014 " + err.message : "") + ".", "error");
     }
   }
